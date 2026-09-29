@@ -1,0 +1,1418 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="splitContainerWhole.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="splitContainerWhole.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="splitContainerWhole.Orientation" type="System.Windows.Forms.Orientation, System.Windows.Forms">
+    <value>Horizontal</value>
+  </data>
+  <data name="splitContainerDocumentSign.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="splitContainerDocumentSign.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="variantList.Alignment" type="System.Windows.Forms.ListViewAlignment, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="variantList.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="variantList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="variantList.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="variantList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 50</value>
+  </data>
+  <metadata name="varImageList.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>607, 17</value>
+  </metadata>
+  <data name="varImageList.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAACU
+        GQAAAk1TRnQBSQFMAgEBFgEAAWQBAQFkAQEBEAEAARABAAT/AQkBAAj/AUIBTQE2AQQGAAE2AQQCAAEo
+        AwABQAMAAWADAAEBAQABCAYAARgYAAGAAgABgAMAAoABAAGAAwABgAEAAYABAAKAAgADwAEAAcAB3AHA
+        AQAB8AHKAaYBAAEzBQABMwEAATMBAAEzAQACMwIAAxYBAAMcAQADIgEAAykBAANVAQADTQEAA0IBAAM5
+        AQABgAF8Af8BAAJQAf8BAAGTAQAB1gEAAf8B7AHMAQABxgHWAe8BAAHWAucBAAGQAakBrQIAAf8BMwMA
+        AWYDAAGZAwABzAIAATMDAAIzAgABMwFmAgABMwGZAgABMwHMAgABMwH/AgABZgMAAWYBMwIAAmYCAAFm
+        AZkCAAFmAcwCAAFmAf8CAAGZAwABmQEzAgABmQFmAgACmQIAAZkBzAIAAZkB/wIAAcwDAAHMATMCAAHM
+        AWYCAAHMAZkCAALMAgABzAH/AgAB/wFmAgAB/wGZAgAB/wHMAQABMwH/AgAB/wEAATMBAAEzAQABZgEA
+        ATMBAAGZAQABMwEAAcwBAAEzAQAB/wEAAf8BMwIAAzMBAAIzAWYBAAIzAZkBAAIzAcwBAAIzAf8BAAEz
+        AWYCAAEzAWYBMwEAATMCZgEAATMBZgGZAQABMwFmAcwBAAEzAWYB/wEAATMBmQIAATMBmQEzAQABMwGZ
+        AWYBAAEzApkBAAEzAZkBzAEAATMBmQH/AQABMwHMAgABMwHMATMBAAEzAcwBZgEAATMBzAGZAQABMwLM
+        AQABMwHMAf8BAAEzAf8BMwEAATMB/wFmAQABMwH/AZkBAAEzAf8BzAEAATMC/wEAAWYDAAFmAQABMwEA
+        AWYBAAFmAQABZgEAAZkBAAFmAQABzAEAAWYBAAH/AQABZgEzAgABZgIzAQABZgEzAWYBAAFmATMBmQEA
+        AWYBMwHMAQABZgEzAf8BAAJmAgACZgEzAQADZgEAAmYBmQEAAmYBzAEAAWYBmQIAAWYBmQEzAQABZgGZ
+        AWYBAAFmApkBAAFmAZkBzAEAAWYBmQH/AQABZgHMAgABZgHMATMBAAFmAcwBmQEAAWYCzAEAAWYBzAH/
+        AQABZgH/AgABZgH/ATMBAAFmAf8BmQEAAWYB/wHMAQABzAEAAf8BAAH/AQABzAEAApkCAAGZATMBmQEA
+        AZkBAAGZAQABmQEAAcwBAAGZAwABmQIzAQABmQEAAWYBAAGZATMBzAEAAZkBAAH/AQABmQFmAgABmQFm
+        ATMBAAGZATMBZgEAAZkBZgGZAQABmQFmAcwBAAGZATMB/wEAApkBMwEAApkBZgEAA5kBAAKZAcwBAAKZ
+        Af8BAAGZAcwCAAGZAcwBMwEAAWYBzAFmAQABmQHMAZkBAAGZAswBAAGZAcwB/wEAAZkB/wIAAZkB/wEz
+        AQABmQHMAWYBAAGZAf8BmQEAAZkB/wHMAQABmQL/AQABzAMAAZkBAAEzAQABzAEAAWYBAAHMAQABmQEA
+        AcwBAAHMAQABmQEzAgABzAIzAQABzAEzAWYBAAHMATMBmQEAAcwBMwHMAQABzAEzAf8BAAHMAWYCAAHM
+        AWYBMwEAAZkCZgEAAcwBZgGZAQABzAFmAcwBAAGZAWYB/wEAAcwBmQIAAcwBmQEzAQABzAGZAWYBAAHM
+        ApkBAAHMAZkBzAEAAcwBmQH/AQACzAIAAswBMwEAAswBZgEAAswBmQEAA8wBAALMAf8BAAHMAf8CAAHM
+        Af8BMwEAAZkB/wFmAQABzAH/AZkBAAHMAf8BzAEAAcwC/wEAAcwBAAEzAQAB/wEAAWYBAAH/AQABmQEA
+        AcwBMwIAAf8CMwEAAf8BMwFmAQAB/wEzAZkBAAH/ATMBzAEAAf8BMwH/AQAB/wFmAgAB/wFmATMBAAHM
+        AmYBAAH/AWYBmQEAAf8BZgHMAQABzAFmAf8BAAH/AZkCAAH/AZkBMwEAAf8BmQFmAQAB/wKZAQAB/wGZ
+        AcwBAAH/AZkB/wEAAf8BzAIAAf8BzAEzAQAB/wHMAWYBAAH/AcwBmQEAAf8CzAEAAf8BzAH/AQAC/wEz
+        AQABzAH/AWYBAAL/AZkBAAL/AcwBAAJmAf8BAAFmAf8BZgEAAWYC/wEAAf8CZgEAAf8BZgH/AQAC/wFm
+        AQABIQEAAaUBAANfAQADdwEAA4YBAAOWAQADywEAA7IBAAPXAQAD3QEAA+MBAAPqAQAD8QEAA/gBAAHw
+        AfsB/wEAAaQCoAEAA4ADAAH/AgAB/wMAAv8BAAH/AwAB/wEAAf8BAAL/AgAD/xUACEcmAAyoBAAMRyQA
+        AagK/wGoAwAFRwX/BEcjAAGoAf8IqAH/AagDAARHBwAB/wJHIwABqAr/AagCAAZHB/8DRyEAAqgB/wGo
+        Af8EqAL/AqgCAANHAf8DRwUAAf8BAAJHIQACqAP/BagB/wKoAgACRwEAAv8DRwX/AQACRyEABKgB/wKo
+        Af8CqAH/AqgCAAJHAQAB/wIAA0cDAAH/AQACRyEABKgB/wKoAf8CqAH/A6gBAAJHAQAB/wEAAf8BAANH
+        A/8BAAJHIQACqAH/AagB/wKoAf8CqAH/A6gBAAJHAQAB/wMAAf8DRwEAAf8BAAJHIQACqAH/AagB/wKo
+        Af8CqAH/AqgCAANHBv8DRwH/A0chAASoAf8FqAH/A6gBAANHAf8GAAZHIQAEqAH/BKgC/wOoAgACRwH/
+        BwAERyMAAagK/wGoAwAFRwT/BUcjAAyoBAAMRzYACEckABAgMAADIAFGAZQLIAIADJIUAAy1AgADIAL/
+        AiABvQf/Ab0CAAGSCv8BkgUACv8FAAG1Cv8BtQIAAyAC/wQgAb0D/wG9AiACAAGSAf8IkgH/AZIFAAH/
+        CAAB/wUAAbUB/wi1Af8BtQIAAyAC/wEXASAB+gEgBf8BFgFHAgABkgr/AZIFAAr/BQABtQr/AbUCAAIg
+        BP8D+gX/AUYB8wEAApIB/wGSAf8EkgL/ApIFAAH/AQAB/wQAAv8FAAK1Af8BtQH/BLUC/wK1AgACIAP/
+        BfoE/wHzASABAAKSA/8FkgH/ApIFAAP/BQAB/wUAArUD/wW1Af8CtQIAASABlAL/A/oBIAP6AUYEIAEA
+        BJIB/wKSAf8CkgH/ApIHAAH/AgAB/wIAAf8FAAS1Af8CtQH/ArUB/wK1AgABIAP/AvoB/wIgA/oD/wEg
+        AQAEkgH/ApIB/wKSAf8DkgYAAf8CAAH/AgAB/wUABLUB/wK1Af8CtQH/A7UBAAMgA/oEIAP6ASAB/wEg
+        AQACkgH/AZIB/wKSAf8CkgH/A5IEAAH/AQAB/wIAAf8CAAH/BQACtQH/AbUB/wK1Af8CtQH/A7UBAAEg
+        Af8D+gL/BCAD+gH/ASABAAKSAf8BkgH/ApIB/wKSAf8CkgUAAf8BAAH/AgAB/wIAAf8FAAK1Af8BtQH/
+        ArUB/wK1Af8CtQIAASAC+gH/Ab0C/wUgAvoB/wEgAQAEkgH/BZIB/wOSBgAB/wUAAf8FAAS1Af8FtQH/
+        A7UBAAIgARYBvQH/ARYGIAP6ASABAASSAf8EkgL/A5IGAAH/BAAC/wUABLUB/wS1Av8DtQEAAyAC/wEW
+        ByAD+gIAAZIK/wGSBQAK/wUAAbUK/wG1AgADIAL/CSAC+gIADJIUAAy1AgAPIAH6MwAN7AMADewDAA3s
+        EQAC7QGtC/8B7AMAAa0L/wHsAQACogGtC/8B7BEAAe0BmQGtAf8DrQH/Ba0B/wHsAgABmQGtAf8DrQH/
+        Ba0B/wHsAQABogGZAa0B/wOtAf8FrQH/AewDAAH5AfsB/AMAB/kBAAHtAZkBrQH/Aa0B/wGtB/8B7AIA
+        AZkBrQH/Aa0B/wGtB/8B7AEAAaIBmQGtAf8BrQH/Aa0H/wHsAwAB+QH7AfwCAAH5B/sBAAHtAZkBrQH/
+        A60B/wWtAf8B7AIAAZkBrQH/A60B/wWtAf8B7AEAAaIBmQGtAf8DrQH/Ba0B/wHsAwAB+QH7AfwBAAH6
+        AvsG/AEAAe0BmQGtC/8B7AIAAZkBrQv/AewBAAGiAZkBrQv/AewDAAH5AfsB/AP6AfsHAAHtAZkBrQH/
+        Ca0B/wHsAgABmQGtAf8JrQH/AewBAAGiAZkBrQH/Ca0B/wHsAwAB+QH7BfoB+wYAAe0BmQGtAf8JrQH/
+        AewCAAGZAa0B/wmtAf8B7AEAAaIBmQGtAf8JrQH/AewDAAH5A/oB+QP6BgAB7QGZAa0L/wHsAgABmQGt
+        C/8B7AEAAaIBmQGtC/8B7AMAAfkC+gEAAfkB+wP6AfwB+wH5AgAB7QGZDK0B7AIAAZkMrQHsAQABogGZ
+        DK0B7AP5A/oBAAH5AvsD+gH7AfkCAAHtAZkI7AGZAewFAAGZCOwBmQHsBAABogGZCOwBmQHsBAAB+wP6
+        AfwCAAH5AvsD+gMAAe0B/wHtAf8B7QH/BO0B/wHtBQAB/wEAAf8BAAH/BAAB/wUAAaIB/wGiAf8BogH/
+        BKIB/wGiBAAC+gP8AwAC+QH7AvoDAAHtAf8D7QH/BO0B/wHtBQAB/wMAAf8EAAH/BQABogH/A6IB/wSi
+        Af8Bog8AA/oCAAHtCv8B7QUACv8FAAGiCv8BohAAA/oBAAztFAAMohEAAvo/AAH6AwAN7BUAAUMDAAFt
+        AQABkgQAECADYAGoC/8B7BMAAW0BtAGsA4oBrAGyAQAEigMgAUYBlAsgAWAC3QGoAf8DqAH/BagB/wHs
+        AwABJgH7AfwDAAf5AgABswesBooDIAL/AiABvQf/Ab0BYALdAagB/wGoAf8BqAf/AewDAAEmAfsB/AIA
+        AfkH+wEAAW0ErAGtA4sBrQGsAYoDrAMgAv8EIAG9A/8BvQIgAWAC3QGoAf8DqAH/BagB/wHsAwABJgH7
+        AfwBAAH5AfsH/AEAAc8DrAGuAScCLQEzAS0BrgSsAyAC/wEXAyAF/wEWAUcBYALdAagL/wHsAwABJgH7
+        AfwBAAH5AfsB/AYAAZIB5gKsAa0BIQEnAy0BMwEtAa0DrAIgBP8DIAX/AUYB8wFgAt0BqAH/CagB/wHs
+        AwABJgH7AfwBAAH5AfsB/AYAAW0B5gKtAQoCJwQtATMBrgOsAiAE/wMgBf8B8wEgAWAC3QGoAf8JqAH/
+        AewDAAEmAfsB/AEAAfkB+wH8BgABbQHmAq0BCgEnBi0BrgOsASABlAX/BCABRgQgAWAC3QGoC/8B7AMA
+        ASYB+wH8AQAB+QH7AfwCAAH8AfsB+QEAAW0B1QLmAQoBJwIzBC0BrgKsAa0BIAb/AyAB/wEgA/8BIAFg
+        At0MqAHsBCYB+wH8AQAB+QH7BPwB+wH5AQABkgHVA+YBIQIzBCcB5gOsCiABRgH/ARcBIAH/ASABYAHd
+        DWACAAT7AfwCAAH5BPsB+QMAAbMD5gFmASEDJwEhAa4E5gEgBv8HIAH/ASABYAHdCGAB/wEAAf8BAAFg
+        AwAE/AMABPkEAAFtAdUE5gMKBuYBIAP/Ab0C/wcgAf8BIAFgAd0NYBMAAbMB1QfmAc8E5gIgARYBvQH/
+        ARYKIAFgDd0BYBQAAW0BswG0AdUC5gLPAW0E5gMgAv8BFgogD2AWAAGSA20BkgEAAbwEbQMgAv8LIDAA
+        ECCAAAeSAgAB/wG8AbsBTwwAAf8BvAG7AU8DAAe1AgAB/wG8AbsBTwMAB6gCAAH/AbwBuwFPAwABkgb/
+        AQAD/wHdATkBkgMABv8BAAP/Ad0BOQGSAgABtQb/AQAD/wHdATkBkgIAAagG/wEAA/8B3QE5AZICAAGS
+        Af8EkgH/AQAFBwHsAwAB/wQAAf8BAAUHAewCAAG1Af8EtQH/AQAFBwHsAgABqAH/BKgB/wEABQcB7AIA
+        AZIH/wkAB/8IAAG1B/8IAAGoB/8IAAGSAf8FkgH/AQABvAJtAf8EAAH/BQAB/wEAAbwCbQH/AwABtQH/
+        BbUB/wEAAbwCbQH/AwABqAH/BagB/wEAAbwCbQH/AwABkgj/AQADvAQACP8BAAO8AwABtQj/AQADvAMA
+        AagI/wEAA7wDAAGSAf8DkgH/A5IB/wcAAf8DAAH/AwAB/wYAAbUB/wO1Af8DtQH/BgABqAH/A6gB/wOo
+        Af8GAAGSAf8BkgH/AZIG/wGSBQAB/wEAAf8BAAb/BQABtQH/AbUB/wG1Bv8BtQQAAagB/wGoAf8BqAb/
+        AagEAAGSAf8DkgH/BJIB/wGSBQAB/wMAAcMEAAH/BQABtQH/A7UB/wS1Af8BtQQAAagB/wOoAcMEqAH/
+        AagEAAGSCv8BkgUACv8FAAG1Cv8BtQQAAagK/wGoBAABkgH/CJIB/wGSBQAB/wgAAf8FAAG1Af8ItQH/
+        AbUEAAGoAf8IqAH/AagEAAGSAf8IkgH/AZIFAAH/CAAB/wUAAbUB/wi1Af8BtQQAAagB/wioAf8BqAQA
+        AZIK/wGSBQAK/wUAAbUK/wG1BAABqAr/AagEAAySFAAMtQQADKhGAAztFAAMtQQADKgEAAHtCv8B7QUA
+        Cv8FAAG1Cv8BtQQAAagK/wGoBAAB7QH/CO0B/wHtBQAB/wgAAf8FAAG1Af8ItQH/AbUEAAGoAf8IqAH/
+        AagEAAHtCv8B7QUACv8FAAG1Cv8BtQQAAagK/wGoBAAB7QH/CO0B/wHtBQAB/wgAAf8FAAG1Af8ItQH/
+        AbUEAAGoAf8IqAH/AagEAAHtCv8B7QUACv8FAAG1Cv8BtQQAAagK/wGoBAAB7QH/A+0B/wTtAf8B7QUA
+        Af8DAAH/BAAB/wUAAbUB/wO1Af8EtQH/AbUEAAGoAf8DqAH/BKgB/wGoBAAB7QH/Ae0B/wHtBv8B7QUA
+        Af8BAAH/AQAG/wUAAbUB/wG1Af8BtQb/AbUEAAGoAf8BqAH/AagG/wGoBAAB7QH/A+0B/wTtAf8B7QUA
+        Af8DAAH/BAAB/wUAAbUB/wO1Af8EtQH/AbUEAAGoAf8DqAH/BKgB/wGoBAAB7Qr/Ae0FAAr/BQABtQr/
+        AbUEAAGoCv8BqAQAAe0B/wjtAf8B7QUAAf8IAAH/BQABtQH/CLUB/wG1BAABqAH/CKgB/wGoBAAB7QH/
+        CO0B/wHtBQAB/wgAAf8FAAG1Af8ItQH/AbUEAAGoAf8IqAH/AagEAAHtCv8B7QUACv8FAAG1Cv8BtQQA
+        AagK/wGoBAAM7RQADLUEAAyoQgABQgFNAT4HAAE+AwABKAMAAUADAAFgAwABAQEAAQEGAAEDFgAD/wEA
+        Av8B8AEPBAABwAEDAcABAwQAAcABAwGAAQEEAAHAAQMBgAEBBAABwAEDBgABgAEDBgABgAEDBgABgAED
+        BgABgAEBBgABgAEBBgABgAEDBgABgAEBBgABgAEBAYABAQQAAcABAwGAAQEEAAHAAQMBwAEDBAAC/wHw
+        AQ8GAAb/AgABwAEDAcABAwHAAQMCAAHAAQMBwAEDAcABAwIAAcABAwHAAQMBwAEDAgABwAEDAcABAwHA
+        AQMCAAGAAQMBgAEDAYABAwIAAYABAwGAAQMBgAEDAgABgAEDAYABAwGAAQMCAAGAAQEBgAEBAYABAQIA
+        AYABAQGAAQEBgAEBAgABgAEDAYABAwGAAQMCAAGAAQEBgAEBAYABAQIAAYABAQGAAQEBgAEBAgABwAED
+        AcABAwHAAQMCAAHAAQMBwAEDAcABAwIABv8B4AEAAeABAAHgAQAC/wGAAQABgAEAAYABAAL/AYABAAGA
+        AQABgAEAAeMCgAEAAYABAAGAAQAB4wEAAYABAAGAAQABgAEAAeIBAAGAAQABgAEAAYABAAHgAT8BgAEA
+        AYABAAGAAQAB4AEfAYABAAGAAQABgAEAAeABHwGAAQABgAEAAYABAAHiAQEBgAEAAYABAAGAAQABAgEB
+        AYABBwGAAQcBgAEHAYMBAwGAAQcBgAEHAYABBwKDAYABBwGAAQcBgAEHAf8B8QGAAQcBgAEHAYABBwH/
+        AfgBgAEHAYABBwGAAQcB/wH8B/8B/gHgAQAC/wH4ASAEAAL/AeAFAAHjAYABwAUAAeMBAAGABQAB4gEA
+        AYAFAAHiAT8GAAHiAT8GAAHiAT8GAAHiATEGAAECAQEFAAEBAYMBAwGABAABAQHDAYcBgAQAAQEC/wHA
+        BAABAQL/AeAEAAEBAv8B+AEgAgAG/wIACf8BAwH/AQMB/wEDAf8BAwEAAQEBAAEBAQABAQEAAQEBAAEB
+        AQABAQEAAQEBAAEBAQABAQEAAQEBAAEBAQABAQEAAQEBAAEBAQABAQEAAQEBAAEDAQABAwEAAQMBAAED
+        AQABAwEAAQMBAAEDAQABAwEAAQMBAAEDAQABAwEAAQMBAAEPAQABDwEAAQ8BAAEPAQABDwEAAQ8BAAEP
+        AQABDwEAAQ8BAAEPAQABDwEAAQ8BAAEPAQABDwEAAQ8BAAEPAQABDwEAAQ8BAAEPAQABDwEAAQ8BAAEP
+        AQABDwEAAQ8BAAEPAQABDwEAAQ8BAAEPCP8BwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHA
+        AQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHA
+        AQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHA
+        AQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHAAQMBwAEDAcABAwHA
+        AQMBwAEDAcABAwj/Cw==
+</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="variantList.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;variantList.Name" xml:space="preserve">
+    <value>variantList</value>
+  </data>
+  <data name="&gt;&gt;variantList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;variantList.Parent" xml:space="preserve">
+    <value>splitContainerDocumentSign.Panel1</value>
+  </data>
+  <data name="&gt;&gt;variantList.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel1.Name" xml:space="preserve">
+    <value>splitContainerDocumentSign.Panel1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel1.Parent" xml:space="preserve">
+    <value>splitContainerDocumentSign</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="splitContainerDocumentSign.Panel1MinSize" type="System.Int32, mscorlib">
+    <value>80</value>
+  </data>
+  <data name="signDocumentPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="signDocumentPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="signDocumentPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>25, 50</value>
+  </data>
+  <data name="signDocumentPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;signDocumentPanel.Name" xml:space="preserve">
+    <value>signDocumentPanel</value>
+  </data>
+  <data name="&gt;&gt;signDocumentPanel.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Controls.SignDocumentPanel, Document, Version=1.0.8937.28642, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;signDocumentPanel.Parent" xml:space="preserve">
+    <value>splitContainerDocumentSign.Panel2</value>
+  </data>
+  <data name="&gt;&gt;signDocumentPanel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel2.Name" xml:space="preserve">
+    <value>splitContainerDocumentSign.Panel2</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel2.Parent" xml:space="preserve">
+    <value>splitContainerDocumentSign</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="splitContainerDocumentSign.Size" type="System.Drawing.Size, System.Drawing">
+    <value>150, 50</value>
+  </data>
+  <data name="splitContainerDocumentSign.SplitterDistance" type="System.Int32, mscorlib">
+    <value>121</value>
+  </data>
+  <data name="splitContainerDocumentSign.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Name" xml:space="preserve">
+    <value>splitContainerDocumentSign</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.Parent" xml:space="preserve">
+    <value>splitContainerWhole.Panel1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocumentSign.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel1.Name" xml:space="preserve">
+    <value>splitContainerWhole.Panel1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel1.Parent" xml:space="preserve">
+    <value>splitContainerWhole</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="splitContainerWhole.Panel1MinSize" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="splitContainerDocument.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="splitContainerDocument.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="splitContainerDocument.Orientation" type="System.Windows.Forms.Orientation, System.Windows.Forms">
+    <value>Horizontal</value>
+  </data>
+  <data name="splitContainerImage.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="splitContainerImage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="conversationEmptyLabel.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="conversationEmptyLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="conversationEmptyLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>90, 13</value>
+  </data>
+  <data name="conversationEmptyLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="conversationEmptyLabel.Text" xml:space="preserve">
+    <value>No conversations</value>
+  </data>
+  <data name="&gt;&gt;conversationEmptyLabel.Name" xml:space="preserve">
+    <value>conversationEmptyLabel</value>
+  </data>
+  <data name="&gt;&gt;conversationEmptyLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;conversationEmptyLabel.Parent" xml:space="preserve">
+    <value>conversationTree</value>
+  </data>
+  <data name="&gt;&gt;conversationEmptyLabel.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="conversationTree.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="conversationTree.ImageIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <metadata name="conversationImageList.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="conversationImageList.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAADQ
+        BwAAAk1TRnQBSQFMAgEBAgEAAYABAAGAAQABDQEAAQ0BAAT/AQkBAAj/AUIBTQE2AQQGAAE2AQQCAAEo
+        AwABNAMAAQ0DAAEBAQABCAUAAaQBAhgAAYACAAGAAwACgAEAAYADAAGAAQABgAEAAoACAAPAAQABwAHc
+        AcABAAHwAcoBpgEAATMFAAEzAQABMwEAATMBAAIzAgADFgEAAxwBAAMiAQADKQEAA1UBAANNAQADQgEA
+        AzkBAAGAAXwB/wEAAlAB/wEAAZMBAAHWAQAB/wHsAcwBAAHGAdYB7wEAAdYC5wEAAZABqQGtAgAB/wEz
+        AwABZgMAAZkDAAHMAgABMwMAAjMCAAEzAWYCAAEzAZkCAAEzAcwCAAEzAf8CAAFmAwABZgEzAgACZgIA
+        AWYBmQIAAWYBzAIAAWYB/wIAAZkDAAGZATMCAAGZAWYCAAKZAgABmQHMAgABmQH/AgABzAMAAcwBMwIA
+        AcwBZgIAAcwBmQIAAswCAAHMAf8CAAH/AWYCAAH/AZkCAAH/AcwBAAEzAf8CAAH/AQABMwEAATMBAAFm
+        AQABMwEAAZkBAAEzAQABzAEAATMBAAH/AQAB/wEzAgADMwEAAjMBZgEAAjMBmQEAAjMBzAEAAjMB/wEA
+        ATMBZgIAATMBZgEzAQABMwJmAQABMwFmAZkBAAEzAWYBzAEAATMBZgH/AQABMwGZAgABMwGZATMBAAEz
+        AZkBZgEAATMCmQEAATMBmQHMAQABMwGZAf8BAAEzAcwCAAEzAcwBMwEAATMBzAFmAQABMwHMAZkBAAEz
+        AswBAAEzAcwB/wEAATMB/wEzAQABMwH/AWYBAAEzAf8BmQEAATMB/wHMAQABMwL/AQABZgMAAWYBAAEz
+        AQABZgEAAWYBAAFmAQABmQEAAWYBAAHMAQABZgEAAf8BAAFmATMCAAFmAjMBAAFmATMBZgEAAWYBMwGZ
+        AQABZgEzAcwBAAFmATMB/wEAAmYCAAJmATMBAANmAQACZgGZAQACZgHMAQABZgGZAgABZgGZATMBAAFm
+        AZkBZgEAAWYCmQEAAWYBmQHMAQABZgGZAf8BAAFmAcwCAAFmAcwBMwEAAWYBzAGZAQABZgLMAQABZgHM
+        Af8BAAFmAf8CAAFmAf8BMwEAAWYB/wGZAQABZgH/AcwBAAHMAQAB/wEAAf8BAAHMAQACmQIAAZkBMwGZ
+        AQABmQEAAZkBAAGZAQABzAEAAZkDAAGZAjMBAAGZAQABZgEAAZkBMwHMAQABmQEAAf8BAAGZAWYCAAGZ
+        AWYBMwEAAZkBMwFmAQABmQFmAZkBAAGZAWYBzAEAAZkBMwH/AQACmQEzAQACmQFmAQADmQEAApkBzAEA
+        ApkB/wEAAZkBzAIAAZkBzAEzAQABZgHMAWYBAAGZAcwBmQEAAZkCzAEAAZkBzAH/AQABmQH/AgABmQH/
+        ATMBAAGZAcwBZgEAAZkB/wGZAQABmQH/AcwBAAGZAv8BAAHMAwABmQEAATMBAAHMAQABZgEAAcwBAAGZ
+        AQABzAEAAcwBAAGZATMCAAHMAjMBAAHMATMBZgEAAcwBMwGZAQABzAEzAcwBAAHMATMB/wEAAcwBZgIA
+        AcwBZgEzAQABmQJmAQABzAFmAZkBAAHMAWYBzAEAAZkBZgH/AQABzAGZAgABzAGZATMBAAHMAZkBZgEA
+        AcwCmQEAAcwBmQHMAQABzAGZAf8BAALMAgACzAEzAQACzAFmAQACzAGZAQADzAEAAswB/wEAAcwB/wIA
+        AcwB/wEzAQABmQH/AWYBAAHMAf8BmQEAAcwB/wHMAQABzAL/AQABzAEAATMBAAH/AQABZgEAAf8BAAGZ
+        AQABzAEzAgAB/wIzAQAB/wEzAWYBAAH/ATMBmQEAAf8BMwHMAQAB/wEzAf8BAAH/AWYCAAH/AWYBMwEA
+        AcwCZgEAAf8BZgGZAQAB/wFmAcwBAAHMAWYB/wEAAf8BmQIAAf8BmQEzAQAB/wGZAWYBAAH/ApkBAAH/
+        AZkBzAEAAf8BmQH/AQAB/wHMAgAB/wHMATMBAAH/AcwBZgEAAf8BzAGZAQAB/wLMAQAB/wHMAf8BAAL/
+        ATMBAAHMAf8BZgEAAv8BmQEAAv8BzAEAAmYB/wEAAWYB/wFmAQABZgL/AQAB/wJmAQAB/wFmAf8BAAL/
+        AWYBAAEhAQABpQEAA18BAAN3AQADhgEAA5YBAAPLAQADsgEAA9cBAAPdAQAD4wEAA+oBAAPxAQAD+AEA
+        AfAB+wH/AQABpAKgAQADgAMAAf8CAAH/AwAC/wEAAf8DAAH/AQAB/wEAAv8CAAP/oAAJEisAARIHAAES
+        BgAHEhwAAxIDAAESAwABEgYAARIFAAESHAABEgEAARICAAESAQABEgIAARIGAAESAgABEgIAARIcAAES
+        AQABEgEAARIDAAESAQABEgYAARIBAAESAQABEgEAARIcAAESAQAJEgYABxIcAAESBwABEisACRKSAAFC
+        AU0BPgcAAT4DAAEoAwABNAMAAQ0DAAEBAQABAQUAAWgXAAP/AQAD/wHABAAD/wHABAAD/wHABAAB4AEP
+        Af8BwAQAAu8BwAFABAABjgHvAd8BQAQAAa0BbwHbAUAEAAGrAa8B1QFABAABoAEPAcABQAQAAr8B/wHA
+        BAABgAE/Af8BwAQAA/8BwAQAA/8BwAQACw==
+</value>
+  </data>
+  <data name="conversationTree.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="conversationTree.SelectedImageIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="conversationTree.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 412</value>
+  </data>
+  <data name="conversationTree.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;conversationTree.Name" xml:space="preserve">
+    <value>conversationTree</value>
+  </data>
+  <data name="&gt;&gt;conversationTree.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TreeView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;conversationTree.Parent" xml:space="preserve">
+    <value>splitContainerImage.Panel1</value>
+  </data>
+  <data name="&gt;&gt;conversationTree.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel1.Name" xml:space="preserve">
+    <value>splitContainerImage.Panel1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel1.Parent" xml:space="preserve">
+    <value>splitContainerImage</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="pdfViewControl.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="pdfViewControl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="pdfViewControl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>484, 412</value>
+  </data>
+  <data name="pdfViewControl.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;pdfViewControl.Name" xml:space="preserve">
+    <value>pdfViewControl</value>
+  </data>
+  <data name="&gt;&gt;pdfViewControl.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Controls.PdfViewControl.PDFView, Document, Version=1.0.8937.28642, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;pdfViewControl.Parent" xml:space="preserve">
+    <value>splitContainerImage.Panel2</value>
+  </data>
+  <data name="&gt;&gt;pdfViewControl.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="imageShowControl.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="imageShowControl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="imageShowControl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>484, 412</value>
+  </data>
+  <data name="imageShowControl.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;imageShowControl.Name" xml:space="preserve">
+    <value>imageShowControl</value>
+  </data>
+  <data name="&gt;&gt;imageShowControl.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Controls.ImageShowControl, Document, Version=1.0.8937.28642, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;imageShowControl.Parent" xml:space="preserve">
+    <value>splitContainerImage.Panel2</value>
+  </data>
+  <data name="&gt;&gt;imageShowControl.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel2.Name" xml:space="preserve">
+    <value>splitContainerImage.Panel2</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel2.Parent" xml:space="preserve">
+    <value>splitContainerImage</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="splitContainerImage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 412</value>
+  </data>
+  <data name="splitContainerImage.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Name" xml:space="preserve">
+    <value>splitContainerImage</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.Parent" xml:space="preserve">
+    <value>splitContainerDocument.Panel1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerImage.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel1.Name" xml:space="preserve">
+    <value>splitContainerDocument.Panel1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel1.Parent" xml:space="preserve">
+    <value>splitContainerDocument</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="splitContainerBrowser.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="splitContainerBrowser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="splitContainerBrowser.Orientation" type="System.Windows.Forms.Orientation, System.Windows.Forms">
+    <value>Horizontal</value>
+  </data>
+  <metadata name="contextMenuStripBrowser.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>840, 17</value>
+  </metadata>
+  <data name="ToolStripMenuItemCut.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 22</value>
+  </data>
+  <data name="ToolStripMenuItemCut.Text" xml:space="preserve">
+    <value>Cut</value>
+  </data>
+  <data name="ToolStripMenuItemCopy.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 22</value>
+  </data>
+  <data name="ToolStripMenuItemCopy.Text" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="ToolStripMenuItemPaste.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 22</value>
+  </data>
+  <data name="ToolStripMenuItemPaste.Text" xml:space="preserve">
+    <value>Insert</value>
+  </data>
+  <data name="toolStripMenuItemRefresh.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 22</value>
+  </data>
+  <data name="toolStripMenuItemRefresh.Text" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="toolStripMenuItemText.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 22</value>
+  </data>
+  <data name="toolStripMenuItemText.Text" xml:space="preserve">
+    <value>Show HTML</value>
+  </data>
+  <data name="toolStripMenuItemText.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="contextMenuStripBrowser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 114</value>
+  </data>
+  <data name="contextMenuStripBrowser.Text" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="&gt;&gt;contextMenuStripBrowser.Name" xml:space="preserve">
+    <value>contextMenuStripBrowser</value>
+  </data>
+  <data name="&gt;&gt;contextMenuStripBrowser.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="browser.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="browser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="browser.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>20, 20</value>
+  </data>
+  <data name="browser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 221</value>
+  </data>
+  <data name="browser.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;browser.Name" xml:space="preserve">
+    <value>browser</value>
+  </data>
+  <data name="&gt;&gt;browser.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Web.ExtendedBrowserControl, Win, Version=1.0.8937.28638, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;browser.Parent" xml:space="preserve">
+    <value>splitContainerBrowser.Panel1</value>
+  </data>
+  <data name="&gt;&gt;browser.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel1.Name" xml:space="preserve">
+    <value>splitContainerBrowser.Panel1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel1.Parent" xml:space="preserve">
+    <value>splitContainerBrowser</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="exportBrowser.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="exportBrowser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="exportBrowser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 161</value>
+  </data>
+  <data name="exportBrowser.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;exportBrowser.Name" xml:space="preserve">
+    <value>exportBrowser</value>
+  </data>
+  <data name="&gt;&gt;exportBrowser.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Web.ExtendedBrowserControl, Win, Version=1.0.8937.28638, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;exportBrowser.Parent" xml:space="preserve">
+    <value>splitContainerBrowser.Panel2</value>
+  </data>
+  <data name="&gt;&gt;exportBrowser.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel2.Name" xml:space="preserve">
+    <value>splitContainerBrowser.Panel2</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel2.Parent" xml:space="preserve">
+    <value>splitContainerBrowser</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="splitContainerBrowser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 221</value>
+  </data>
+  <data name="splitContainerBrowser.SplitterDistance" type="System.Int32, mscorlib">
+    <value>56</value>
+  </data>
+  <data name="splitContainerBrowser.SplitterWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="splitContainerBrowser.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Name" xml:space="preserve">
+    <value>splitContainerBrowser</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.Parent" xml:space="preserve">
+    <value>splitContainerDocument.Panel2</value>
+  </data>
+  <data name="&gt;&gt;splitContainerBrowser.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel2.Name" xml:space="preserve">
+    <value>splitContainerDocument.Panel2</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel2.Parent" xml:space="preserve">
+    <value>splitContainerDocument</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="splitContainerDocument.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 412</value>
+  </data>
+  <data name="splitContainerDocument.SplitterDistance" type="System.Int32, mscorlib">
+    <value>187</value>
+  </data>
+  <data name="splitContainerDocument.SplitterWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="splitContainerDocument.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Name" xml:space="preserve">
+    <value>splitContainerDocument</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.Parent" xml:space="preserve">
+    <value>splitContainerWhole.Panel2</value>
+  </data>
+  <data name="&gt;&gt;splitContainerDocument.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel2.Name" xml:space="preserve">
+    <value>splitContainerWhole.Panel2</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel2.Parent" xml:space="preserve">
+    <value>splitContainerWhole</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="splitContainerWhole.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 412</value>
+  </data>
+  <data name="splitContainerWhole.SplitterWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="splitContainerWhole.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Name" xml:space="preserve">
+    <value>splitContainerWhole</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.Parent" xml:space="preserve">
+    <value>panelMain</value>
+  </data>
+  <data name="&gt;&gt;splitContainerWhole.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="varImageListAdditional.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>190, 17</value>
+  </metadata>
+  <data name="varImageListAdditional.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAAAo
+        DQAAAk1TRnQBSQFMAgEBEAEAAZABAAGQAQABCwEAAQsBAAT/AQkBAAj/AUIBTQE2AQQGAAE2AQQCAAEo
+        AwABLAMAATcDAAEBAQABCAUAAXQBCRgAAYACAAGAAwACgAEAAYADAAGAAQABgAEAAoACAAPAAQABwAHc
+        AcABAAHwAcoBpgEAATMFAAEzAQABMwEAATMBAAIzAgADFgEAAxwBAAMiAQADKQEAA1UBAANNAQADQgEA
+        AzkBAAGAAXwB/wEAAlAB/wEAAZMBAAHWAQAB/wHsAcwBAAHGAdYB7wEAAdYC5wEAAZABqQGtAgAB/wEz
+        AwABZgMAAZkDAAHMAgABMwMAAjMCAAEzAWYCAAEzAZkCAAEzAcwCAAEzAf8CAAFmAwABZgEzAgACZgIA
+        AWYBmQIAAWYBzAIAAWYB/wIAAZkDAAGZATMCAAGZAWYCAAKZAgABmQHMAgABmQH/AgABzAMAAcwBMwIA
+        AcwBZgIAAcwBmQIAAswCAAHMAf8CAAH/AWYCAAH/AZkCAAH/AcwBAAEzAf8CAAH/AQABMwEAATMBAAFm
+        AQABMwEAAZkBAAEzAQABzAEAATMBAAH/AQAB/wEzAgADMwEAAjMBZgEAAjMBmQEAAjMBzAEAAjMB/wEA
+        ATMBZgIAATMBZgEzAQABMwJmAQABMwFmAZkBAAEzAWYBzAEAATMBZgH/AQABMwGZAgABMwGZATMBAAEz
+        AZkBZgEAATMCmQEAATMBmQHMAQABMwGZAf8BAAEzAcwCAAEzAcwBMwEAATMBzAFmAQABMwHMAZkBAAEz
+        AswBAAEzAcwB/wEAATMB/wEzAQABMwH/AWYBAAEzAf8BmQEAATMB/wHMAQABMwL/AQABZgMAAWYBAAEz
+        AQABZgEAAWYBAAFmAQABmQEAAWYBAAHMAQABZgEAAf8BAAFmATMCAAFmAjMBAAFmATMBZgEAAWYBMwGZ
+        AQABZgEzAcwBAAFmATMB/wEAAmYCAAJmATMBAANmAQACZgGZAQACZgHMAQABZgGZAgABZgGZATMBAAFm
+        AZkBZgEAAWYCmQEAAWYBmQHMAQABZgGZAf8BAAFmAcwCAAFmAcwBMwEAAWYBzAGZAQABZgLMAQABZgHM
+        Af8BAAFmAf8CAAFmAf8BMwEAAWYB/wGZAQABZgH/AcwBAAHMAQAB/wEAAf8BAAHMAQACmQIAAZkBMwGZ
+        AQABmQEAAZkBAAGZAQABzAEAAZkDAAGZAjMBAAGZAQABZgEAAZkBMwHMAQABmQEAAf8BAAGZAWYCAAGZ
+        AWYBMwEAAZkBMwFmAQABmQFmAZkBAAGZAWYBzAEAAZkBMwH/AQACmQEzAQACmQFmAQADmQEAApkBzAEA
+        ApkB/wEAAZkBzAIAAZkBzAEzAQABZgHMAWYBAAGZAcwBmQEAAZkCzAEAAZkBzAH/AQABmQH/AgABmQH/
+        ATMBAAGZAcwBZgEAAZkB/wGZAQABmQH/AcwBAAGZAv8BAAHMAwABmQEAATMBAAHMAQABZgEAAcwBAAGZ
+        AQABzAEAAcwBAAGZATMCAAHMAjMBAAHMATMBZgEAAcwBMwGZAQABzAEzAcwBAAHMATMB/wEAAcwBZgIA
+        AcwBZgEzAQABmQJmAQABzAFmAZkBAAHMAWYBzAEAAZkBZgH/AQABzAGZAgABzAGZATMBAAHMAZkBZgEA
+        AcwCmQEAAcwBmQHMAQABzAGZAf8BAALMAgACzAEzAQACzAFmAQACzAGZAQADzAEAAswB/wEAAcwB/wIA
+        AcwB/wEzAQABmQH/AWYBAAHMAf8BmQEAAcwB/wHMAQABzAL/AQABzAEAATMBAAH/AQABZgEAAf8BAAGZ
+        AQABzAEzAgAB/wIzAQAB/wEzAWYBAAH/ATMBmQEAAf8BMwHMAQAB/wEzAf8BAAH/AWYCAAH/AWYBMwEA
+        AcwCZgEAAf8BZgGZAQAB/wFmAcwBAAHMAWYB/wEAAf8BmQIAAf8BmQEzAQAB/wGZAWYBAAH/ApkBAAH/
+        AZkBzAEAAf8BmQH/AQAB/wHMAgAB/wHMATMBAAH/AcwBZgEAAf8BzAGZAQAB/wLMAQAB/wHMAf8BAAL/
+        ATMBAAHMAf8BZgEAAv8BmQEAAv8BzAEAAmYB/wEAAWYB/wFmAQABZgL/AQAB/wJmAQAB/wFmAf8BAAL/
+        AWYBAAEhAQABpQEAA18BAAN3AQADhgEAA5YBAAPLAQADsgEAA9cBAAPdAQAD4wEAA+oBAAPxAQAD+AEA
+        AfAB+wH/AQABpAKgAQADgAMAAf8CAAH/AwAC/wEAAf8DAAH/AQAB/wEAAv8CAAP//wD/AE4AAe0IAAPt
+        BQAB7RoAAu0HAATtBAAB7Q8AAe0B8wkAA+0GAAXtAwAD7QQAAe0IAAHzAe0B8wgAAe0BAAHtBwAF7QIA
+        BO0DAAHtCQAB8wHtAfMCAAHtAwAC7QIAAe0HAAXtAQAB7QEAA+0CAAHtCgAB8wHtAfMBAAHtAwAD7QEA
+        Au0HAAbtAgAD7QEAAe0LAAHzAe0B8wHtAgAB7QIABe0HAAXtAwAE7QwAAfMC7QEAAu0EAAPtCAAE7QQA
+        A+0KABDtAgAQ7QgAA+0HAAbtAgAC7QHyFQAH7QgAA+0CAAPtAfITAATtAQAE7QYAAu0BAAHtAgAB8gPt
+        AfISAATtAQAE7QUAAu0CAAHtAwAB8gPtAfIEAAHyCwAF7QEABe0DAALtCAAB8gPtAfICAAHyAe0EAAHt
+        AfMFAAXtAQAF7Q4AAfID7QHyAQAC7QQAAfMB7QHzBAAC7QIAAe0BAAHtAgAC7QMAAu0KAAHyA+0B8gLt
+        BQAB8wHtAfMCAAHtAQAC7QUAAu0FAALtAgAB7QcAAfIF7QYAAfMB7QHzAQAB7QEAA+0DAAPtBgAC7QEA
+        Ae0IAAHyBO0HAAHzAe0B8wHtAgAD7QEAA+0IAAPtBgAB8gbtCAAB8wLtBAAD7QcABu0FAAHyB+0GAAXt
+        GAAB/wEZAdwB2wHcARkB/wQAAfQB7wPtAe8B9AcAAe0KAAFBBgAB8wHcBdsB3AHzAgAB8QftAfEGAALt
+        CQACQQQAAf8B3ALbAwAC2wHcAf8B9APtAwAD7QH0AQAH7QQAB0EDAAEZA9sDAAPbARkB7wPtAwAD7QHv
+        BwAC7QMACEECAAHcA9sDAAPbAdwE7QMABO0IAALtBwAEQQEABNsDAATbBO0DAATtBwAC7QMACEECAAHc
+        AdsHAAHbAdwC7QcAAu0BAAftBAAHQQMAARkC2wUAAtsBGQHvAu0FAALtAe8FAALtCQACQQQAAf8B3ALb
+        AwAC2wHcAf8B9APtAwAD7QH0BQAB7QoAAUEGAAH0AdwC2wEAAtsB3AH0AgAB8QPtAQAD7QHxGQAB/wEZ
+        AdwB2wHcARkB/wQAAfQB7wPtAe8B9EcABe0PAAntAwAH7QMAA+0DAAPtAgAB7QEAAe0BAAHtAQAB7QEA
+        Ae0CAAHtBwAB7QMAAe0FAAHtAwAB7QEABe0BAAHtAgAB7QEAA+0BAAHtAQAB7QIAAe0HAAHtBgAB7QYA
+        Ae0HAAHtAgAB7QEAAe0BAAHtAgAB7QMAAe0DAAHtAwAB7QUAA+0FAAHtBwAB7QIAAe0BAAHtAQAB7QEA
+        Ae0BAAHtAgAB7QIAAe0BAAHtAgAB7QQAAe0BAAHtAQAB7QQACe0CAALtAQAC7QEAAe0BAAHtAgAB7QEA
+        Ae0DAAHtAQAB7QYAAe0IAAHtAwAB7QQAAe0KAAntBgAB7QgAAe0DAAHtBAAJ7REAAe0IAAXtOgABQgFN
+        AT4HAAE+AwABKAMAASwDAAE3AwABAQEAAQEFAAG4AQEWAAP/WQAF/wHwAgAF/wHwAgAB/wH+Af8BHwF/
+        AfACAAH/Af4BfwEPAX8B8AIAAfMB/gE/AQcBHgHwAgAB8QH+Ab8BgwEOAfACAAH4AdwB3wHBAUYB8AIA
+        AfwBXAFPAeABYgHwAgAB/gEbAQcB8AFwAfACAAH/ARMBxwH4AXgB8AIAAfwBAAEDAgAB8AIAAfEB/AEM
+        AX8B/wHwAgABwAF/AYwBPwH/AfACAAGAAT8BLAEfAf8B8AIAAYABPgFuAQ8BfwHwAwABHAH/AQYBeQHw
+        AwABHwH/AYIBeAHwAwABHAH/AcABfAFgAgABgAE+AW8B4AF+ASACAAGAAT8BLwHwAX8DAAHAAX8BjwHA
+        AX8BgAIAAfEB/AEPAYABfgMAA/8BAQHgATACAAH7Af8BfgEAAcABEAIAAfkB/wE8BQABgAHwARwFAAH+
+        AXABDAUAAf8BPwGEBQAB/gFwAQwFAAGAAfABHAUAAfkB/wE8BQAB+wH/AX4BAAHAARACAAP/AQEB4AEw
+        AgAF/wHwAgAD/wGDAf8B8AIAAYABOAEOATgB1QFQAgABvwG7Ae4BggHRAVACAAK/AX4B/gHVAbACAAG7
+        Ab4BPgH+AdUBUAIAAbUBvQFeAQAByQFQAgABrgG/AX8BuwHfAfACAAGAAT8BfwG7AcABEAIAAv8BfwGD
+        Af8B8AIABf8B8AIACw==
+</value>
+  </data>
+  <data name="ToolStripMenuItemSelectAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>159, 22</value>
+  </data>
+  <data name="ToolStripMenuItemSelectAll.Text" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="toolStripMenuItemProperties.Size" type="System.Drawing.Size, System.Drawing">
+    <value>159, 22</value>
+  </data>
+  <data name="toolStripMenuItemProperties.Text" xml:space="preserve">
+    <value>Properties</value>
+  </data>
+  <metadata name="toolStrip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>366, 17</value>
+  </metadata>
+  <metadata name="toolBarImageList.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>464, 17</value>
+  </metadata>
+  <data name="toolBarImageList.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAADw
+        DgAAAk1TRnQBSQFMAgEBCAEAAVwBAQFcAQEBEAEAARABAAT/AQkBAAj/AUIBTQE2AQQGAAE2AQQCAAEo
+        AwABQAMAATADAAEBAQABCAYAAQwYAAGAAgABgAMAAoABAAGAAwABgAEAAYABAAKAAgADwAEAAcAB3AHA
+        AQAB8AHKAaYBAAEzBQABMwEAATMBAAEzAQACMwIAAxYBAAMcAQADIgEAAykBAANVAQADTQEAA0IBAAM5
+        AQABgAF8Af8BAAJQAf8BAAGTAQAB1gEAAf8B7AHMAQABxgHWAe8BAAHWAucBAAGQAakBrQIAAf8BMwMA
+        AWYDAAGZAwABzAIAATMDAAIzAgABMwFmAgABMwGZAgABMwHMAgABMwH/AgABZgMAAWYBMwIAAmYCAAFm
+        AZkCAAFmAcwCAAFmAf8CAAGZAwABmQEzAgABmQFmAgACmQIAAZkBzAIAAZkB/wIAAcwDAAHMATMCAAHM
+        AWYCAAHMAZkCAALMAgABzAH/AgAB/wFmAgAB/wGZAgAB/wHMAQABMwH/AgAB/wEAATMBAAEzAQABZgEA
+        ATMBAAGZAQABMwEAAcwBAAEzAQAB/wEAAf8BMwIAAzMBAAIzAWYBAAIzAZkBAAIzAcwBAAIzAf8BAAEz
+        AWYCAAEzAWYBMwEAATMCZgEAATMBZgGZAQABMwFmAcwBAAEzAWYB/wEAATMBmQIAATMBmQEzAQABMwGZ
+        AWYBAAEzApkBAAEzAZkBzAEAATMBmQH/AQABMwHMAgABMwHMATMBAAEzAcwBZgEAATMBzAGZAQABMwLM
+        AQABMwHMAf8BAAEzAf8BMwEAATMB/wFmAQABMwH/AZkBAAEzAf8BzAEAATMC/wEAAWYDAAFmAQABMwEA
+        AWYBAAFmAQABZgEAAZkBAAFmAQABzAEAAWYBAAH/AQABZgEzAgABZgIzAQABZgEzAWYBAAFmATMBmQEA
+        AWYBMwHMAQABZgEzAf8BAAJmAgACZgEzAQADZgEAAmYBmQEAAmYBzAEAAWYBmQIAAWYBmQEzAQABZgGZ
+        AWYBAAFmApkBAAFmAZkBzAEAAWYBmQH/AQABZgHMAgABZgHMATMBAAFmAcwBmQEAAWYCzAEAAWYBzAH/
+        AQABZgH/AgABZgH/ATMBAAFmAf8BmQEAAWYB/wHMAQABzAEAAf8BAAH/AQABzAEAApkCAAGZATMBmQEA
+        AZkBAAGZAQABmQEAAcwBAAGZAwABmQIzAQABmQEAAWYBAAGZATMBzAEAAZkBAAH/AQABmQFmAgABmQFm
+        ATMBAAGZATMBZgEAAZkBZgGZAQABmQFmAcwBAAGZATMB/wEAApkBMwEAApkBZgEAA5kBAAKZAcwBAAKZ
+        Af8BAAGZAcwCAAGZAcwBMwEAAWYBzAFmAQABmQHMAZkBAAGZAswBAAGZAcwB/wEAAZkB/wIAAZkB/wEz
+        AQABmQHMAWYBAAGZAf8BmQEAAZkB/wHMAQABmQL/AQABzAMAAZkBAAEzAQABzAEAAWYBAAHMAQABmQEA
+        AcwBAAHMAQABmQEzAgABzAIzAQABzAEzAWYBAAHMATMBmQEAAcwBMwHMAQABzAEzAf8BAAHMAWYCAAHM
+        AWYBMwEAAZkCZgEAAcwBZgGZAQABzAFmAcwBAAGZAWYB/wEAAcwBmQIAAcwBmQEzAQABzAGZAWYBAAHM
+        ApkBAAHMAZkBzAEAAcwBmQH/AQACzAIAAswBMwEAAswBZgEAAswBmQEAA8wBAALMAf8BAAHMAf8CAAHM
+        Af8BMwEAAZkB/wFmAQABzAH/AZkBAAHMAf8BzAEAAcwC/wEAAcwBAAEzAQAB/wEAAWYBAAH/AQABmQEA
+        AcwBMwIAAf8CMwEAAf8BMwFmAQAB/wEzAZkBAAH/ATMBzAEAAf8BMwH/AQAB/wFmAgAB/wFmATMBAAHM
+        AmYBAAH/AWYBmQEAAf8BZgHMAQABzAFmAf8BAAH/AZkCAAH/AZkBMwEAAf8BmQFmAQAB/wKZAQAB/wGZ
+        AcwBAAH/AZkB/wEAAf8BzAIAAf8BzAEzAQAB/wHMAWYBAAH/AcwBmQEAAf8CzAEAAf8BzAH/AQAC/wEz
+        AQABzAH/AWYBAAL/AZkBAAL/AcwBAAJmAf8BAAFmAf8BZgEAAWYC/wEAAf8CZgEAAf8BZgH/AQAC/wFm
+        AQABIQEAAaUBAANfAQADdwEAA4YBAAOWAQADywEAA7IBAAPXAQAD3QEAA+MBAAPqAQAD8QEAA/gBAAHw
+        AfsB/wEAAaQCoAEAA4ADAAH/AgAB/wMAAv8BAAH/AwAB/wEAAf8BAAL/AgAD//8A/wD/AP8AEQAB9wHr
+        Ae8CAAmSDAAJkhwAAfcBbgFMAXQCAAGSA7wE/wGSDAABkgT/A7wBkgMACxINAAH3AW4BTAFTAZoCAAGS
+        A7wE/wGSDAABkgT/A7wBkgIAAWYBBwrtAWYLAAH3AW4BTAFTAXoDAAGSBLwD/wGSDAABkgP/BLwBkgIA
+        ARIB9ALzAd0BvAIJA08BbQESCgABBwFuAUwBUwF6BAABkgW8Av8BkgwAAZIC/wW8AZIBAAFmAbwE/wH0
+        ARkBCQEzATYBLQLsAYYDAAG1BBMBtQHtAUwBUwF6BQAEkgS8AZIMAAGSBLwEkgEAARIG/wH0ARkB+gE5
+        AS0C9wESAgABtQETAQkCGQEJARMBrgEHAZoGAASSArwSqAK8BJIBAAESB5IB7QJPAUkC9wESAQABtQET
+        Av8B9AHiAhkBEwG1CAADkgK8AagB/wHiAf8B4gH/AeIBuwKoAbsB4gH/AeIB/wHiAf8BqAK8A5ICAAES
+        C+8B7AH3ARIBAAETAQkC/wH0AeIBGQHcAQkBEwkABJIBqAL/AeIB/wHiAf8BuwKoAbsB/wHiAf8B4gL/
+        AagEkgMAAYYC7wLxAfACvAQHARIB9wESAQABEwEZBhMBGQETDQABqAH/AeIB/wHiAf8B4gG7AqgBuwHi
+        Af8B4gH/AeIB/wGoCAAChgHrArwBBwHvAbUB9wGSAhIB9wESAQABEwEZBhMBGQETCAABqAQAAagC/wHi
+        Af8B4gH/AbsCqAG7Af8B4gH/AeIC/wGoBAABqAUAAQ8B/wUHAf8BDwEUAe0BZgEAARMBCQIZAuEB3AEZ
+        AQkBEwcAA6gDAAGoAf8B4gH/AeIIqAHiAf8B4gH/AagDAAOoBAABCgEHBRIB/wESAQ8BZgIAAbUBEwEZ
+        AtwBGQH0Af8BEwEHCAABqAQAAagC/wHiAf8BqAK7AqgCuwGoAf8B4gL/AagEAAGoBgABDwH/BfAB/wEP
+        BAABtAETAQkCGQEJARMBtQkAAagEAAGoBP8BqAG7AagCAAGoAbsBqAT/AagEAAGoBgABEAHyBRUB/wEV
+        AaEEAAG1BBMBBwsAA6gBAAeoBAAHqAEAA6gIAAEPB/QBDzgACA8DAA2oAgAQqAIADagNAAH3AesB7wIA
+        AagL/wGoAgABqAT/AagI/wG8AagCAAGoC/8BqAwAAfcBbgFMAXQCAAGoC/8BqAIAAagB/wIAAf8BqAH/
+        BwABvAGoAgABqAv/AagLAAH3AW4BTAFTAZoCAAGoC/8BqAIAAagE/wGoCP8BvAGoAgABqAv/AagKAAH3
+        AW4BTAFTAXoDAAGoBP8BqAb/AagCAAGoAf8CAAH/AagB/wcAAbwBqAIAAagG/wGoBP8BqAkAAQcBbgFM
+        AVMBegQAAagD/wKoBv8BqAIAAagB/wIAAf8BqAj/AbwBqAIAAagG/wKoA/8BqAMAAbUEEwG1Ae0BTAFT
+        AXoFAAGoAv8IqAH/AagCAAGoBP8BqAH/BwABvAGoAgABqAH/CKgC/wGoAgABtQETAQkCGQEJARMBrgEH
+        AZoGAAGoAf8JqAH/AagCAAGoAf8CAAH/AagI/wG8AagCAAGoAf8JqAH/AagBAAG1ARMC/wITAhkBEwG1
+        BwABqAL/CKgB/wGoAgABqAH/AgAB/wGoAf8DAAH/AwABvAGoAgABqAH/CKgC/wGoAQABEwEJAv8CEwEZ
+        AdwBCQETBwABqAP/AqgG/wGoAgABqAT/AagB/wEAAbwBAAT/AbwBqAIAAagG/wKoA/8BqAEAARMBGQYT
+        ARkBEwcAAagE/wGoBv8BqAIAAagB/wIAAf8BqAH/AwAB/wMAAbwBqAIAAagG/wGoBP8BqAEAARMBGQYT
+        ARkBEwcAAagL/wGoAgABqAH/AgAB/wGoCP8BvAGoAgABqAv/AagBAAETAQkCGQITAdwBGQEJARMHAASo
+        CP8BqAIAAagE/wGoAf8HAAG8AagCAAGoCP8EqAEAAbUBEwEZAdwCEwH0Af8BEwEHCAABqAH/AagI/wGo
+        AgABqATwAagB/wcAAbwBqAIAAagI/wGoAf8BqAMAAbQBEwEJAhkBCQETAbUKAAKoCP8BqAIAAagE8AGo
+        CP8BvAGoAgABqAj/AqgFAAG1BBMBBwwACqgCABCoAgAKqBQAAUIBTQE+BwABPgMAASgDAAFAAwABMAMA
+        AQEBAAEBBQABgAEBFgAD/4EAAf8B8QGAAT8B/AEBA/8B4QGAAT8B/AEBAcABBwH/AcEBgAE/AfwBAQGA
+        AQMB/wGDAYABPwH8AQEBgAEDAf8BBwGAAT8B/AEBAQABAQHAAQ8BgAE/AfwBAQEAAQEBgAEfAYACAAEB
+        AQABAQEAAT8BwAIAAQMBAAEBAQABPwHgAgABBwEAAQEBAAE/Af4CAAF/AYABAQEAAT8B3gIAAXsB4AEB
+        AQABPwGOAgABcQHgAQMBAAE/Ad4CAAF7AfABBwGAAX8B3gEBAYABewHwAQMBwAH/AeIBAwHAAUcB+AED
+        Bv8B/AEDAYABAwIAAcABAQH/AfEBgAEDAgABwAEBAf8B4QGAAQMCAAHAAQEB/wHBAYABAwIAAcABAQH/
+        AYMBgAEDAgABwAEBAf8BBwGAAQMCAAHAAQEBwAEPAYABAwIAAcABAQGAAR8BgAEDAgABwAEBAQABPwGA
+        AQMCAAHAAQEBAAE/AYABAwIAAcABAQEAAT8BgAEDAgABwAEBAQABPwGAAQMCAAHAAQEBAAE/AYABAwIA
+        AcABAQEAAT8BwAEDAgABwAEDAYABfwHgAQMCAAHAAQcBwAH/AfABAwIAAcABDwL/Cw==
+</value>
+  </data>
+  <data name="toolStripThumb.ImageIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="toolStripThumb.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripThumb.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripThumb.ToolTipText" xml:space="preserve">
+    <value>Show pages panel</value>
+  </data>
+  <data name="toolStripSeparator1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 25</value>
+  </data>
+  <data name="toolStripPrevPage.ImageIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="toolStripPrevPage.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripPrevPage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripPrevPage.ToolTipText" xml:space="preserve">
+    <value>Previous page</value>
+  </data>
+  <data name="toolStripPage.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="toolStripPage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 25</value>
+  </data>
+  <data name="toolStripPage.ToolTipText" xml:space="preserve">
+    <value>Number of current page</value>
+  </data>
+  <data name="toolStripNextPage.ImageIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="toolStripNextPage.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripNextPage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripNextPage.ToolTipText" xml:space="preserve">
+    <value>Next page</value>
+  </data>
+  <data name="toolStripSeparator2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 25</value>
+  </data>
+  <data name="toolStripComboZoom.Items" xml:space="preserve">
+    <value>10%</value>
+  </data>
+  <data name="toolStripComboZoom.Items1" xml:space="preserve">
+    <value>25%</value>
+  </data>
+  <data name="toolStripComboZoom.Items2" xml:space="preserve">
+    <value>50%</value>
+  </data>
+  <data name="toolStripComboZoom.Items3" xml:space="preserve">
+    <value>75%</value>
+  </data>
+  <data name="toolStripComboZoom.Items4" xml:space="preserve">
+    <value>100%</value>
+  </data>
+  <data name="toolStripComboZoom.Items5" xml:space="preserve">
+    <value>200%</value>
+  </data>
+  <data name="toolStripComboZoom.Items6" xml:space="preserve">
+    <value>to window</value>
+  </data>
+  <data name="toolStripComboZoom.Items7" xml:space="preserve">
+    <value>to height</value>
+  </data>
+  <data name="toolStripComboZoom.Items8" xml:space="preserve">
+    <value>to width</value>
+  </data>
+  <data name="toolStripComboZoom.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 25</value>
+  </data>
+  <data name="toolStripComboZoom.ToolTipText" xml:space="preserve">
+    <value>Set the image zoom</value>
+  </data>
+  <data name="toolStripZoomIn.ImageIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="toolStripZoomIn.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripZoomIn.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripZoomIn.ToolTipText" xml:space="preserve">
+    <value>Zoom in</value>
+  </data>
+  <data name="toolStripZoomOut.ImageIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="toolStripZoomOut.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripZoomOut.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripZoomOut.ToolTipText" xml:space="preserve">
+    <value>Zoom out</value>
+  </data>
+  <data name="toolStripSeparator3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 25</value>
+  </data>
+  <data name="toolStripRotateLeft.ImageIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="toolStripRotateLeft.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripRotateLeft.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripRotateLeft.ToolTipText" xml:space="preserve">
+    <value>Rotate left</value>
+  </data>
+  <data name="toolStripRotateRight.ImageIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="toolStripRotateRight.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripRotateRight.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripRotateRight.ToolTipText" xml:space="preserve">
+    <value>Rotate right</value>
+  </data>
+  <data name="toolStripSeparator4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>6, 25</value>
+  </data>
+  <data name="toolStripPrint.ImageIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="toolStripPrint.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
+    <value>Magenta</value>
+  </data>
+  <data name="toolStripPrint.Size" type="System.Drawing.Size, System.Drawing">
+    <value>23, 22</value>
+  </data>
+  <data name="toolStripPrint.ToolTipText" xml:space="preserve">
+    <value>Print page (Ctrl+P)</value>
+  </data>
+  <data name="toolStrip.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="toolStrip.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 25</value>
+  </data>
+  <data name="toolStrip.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;toolStrip.Name" xml:space="preserve">
+    <value>toolStrip</value>
+  </data>
+  <data name="&gt;&gt;toolStrip.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStrip.Parent" xml:space="preserve">
+    <value>toolBarPanel</value>
+  </data>
+  <data name="&gt;&gt;toolStrip.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="toolBarPanel.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="toolBarPanel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="toolBarPanel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 24</value>
+  </data>
+  <data name="toolBarPanel.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="toolBarPanel.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;toolBarPanel.Name" xml:space="preserve">
+    <value>toolBarPanel</value>
+  </data>
+  <data name="&gt;&gt;toolBarPanel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolBarPanel.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;toolBarPanel.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="panelMain.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="panelMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 24</value>
+  </data>
+  <data name="panelMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 412</value>
+  </data>
+  <data name="panelMain.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;panelMain.Name" xml:space="preserve">
+    <value>panelMain</value>
+  </data>
+  <data name="&gt;&gt;panelMain.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panelMain.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panelMain.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="printBrowser.Location" type="System.Drawing.Point, System.Drawing">
+    <value>417, 80</value>
+  </data>
+  <data name="printBrowser.Size" type="System.Drawing.Size, System.Drawing">
+    <value>152, 40</value>
+  </data>
+  <data name="printBrowser.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="printBrowser.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;printBrowser.Name" xml:space="preserve">
+    <value>printBrowser</value>
+  </data>
+  <data name="&gt;&gt;printBrowser.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Web.ExtendedBrowserControl, Win, Version=1.0.8937.28638, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;printBrowser.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;printBrowser.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="transactionControl.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="transactionControl.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="transactionControl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 436</value>
+  </data>
+  <data name="transactionControl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 0</value>
+  </data>
+  <data name="transactionControl.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;transactionControl.Name" xml:space="preserve">
+    <value>transactionControl</value>
+  </data>
+  <data name="&gt;&gt;transactionControl.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Controls.TransactionControl, Document, Version=1.0.8937.28642, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;transactionControl.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;transactionControl.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <metadata name="faxWatcher.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>727, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.Size" type="System.Drawing.Size, System.Drawing">
+    <value>538, 436</value>
+  </data>
+  <data name="&gt;&gt;varImageList.Name" xml:space="preserve">
+    <value>varImageList</value>
+  </data>
+  <data name="&gt;&gt;varImageList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;conversationImageList.Name" xml:space="preserve">
+    <value>conversationImageList</value>
+  </data>
+  <data name="&gt;&gt;conversationImageList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemCut.Name" xml:space="preserve">
+    <value>ToolStripMenuItemCut</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemCut.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemCopy.Name" xml:space="preserve">
+    <value>ToolStripMenuItemCopy</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemCopy.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemPaste.Name" xml:space="preserve">
+    <value>ToolStripMenuItemPaste</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemPaste.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripMenuItemRefresh.Name" xml:space="preserve">
+    <value>toolStripMenuItemRefresh</value>
+  </data>
+  <data name="&gt;&gt;toolStripMenuItemRefresh.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripMenuItemText.Name" xml:space="preserve">
+    <value>toolStripMenuItemText</value>
+  </data>
+  <data name="&gt;&gt;toolStripMenuItemText.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;varImageListAdditional.Name" xml:space="preserve">
+    <value>varImageListAdditional</value>
+  </data>
+  <data name="&gt;&gt;varImageListAdditional.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemSelectAll.Name" xml:space="preserve">
+    <value>ToolStripMenuItemSelectAll</value>
+  </data>
+  <data name="&gt;&gt;ToolStripMenuItemSelectAll.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripMenuItemProperties.Name" xml:space="preserve">
+    <value>toolStripMenuItemProperties</value>
+  </data>
+  <data name="&gt;&gt;toolStripMenuItemProperties.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolBarImageList.Name" xml:space="preserve">
+    <value>toolBarImageList</value>
+  </data>
+  <data name="&gt;&gt;toolBarImageList.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripThumb.Name" xml:space="preserve">
+    <value>toolStripThumb</value>
+  </data>
+  <data name="&gt;&gt;toolStripThumb.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator1.Name" xml:space="preserve">
+    <value>toolStripSeparator1</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripPrevPage.Name" xml:space="preserve">
+    <value>toolStripPrevPage</value>
+  </data>
+  <data name="&gt;&gt;toolStripPrevPage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripPage.Name" xml:space="preserve">
+    <value>toolStripPage</value>
+  </data>
+  <data name="&gt;&gt;toolStripPage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripTextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripNextPage.Name" xml:space="preserve">
+    <value>toolStripNextPage</value>
+  </data>
+  <data name="&gt;&gt;toolStripNextPage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator2.Name" xml:space="preserve">
+    <value>toolStripSeparator2</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripComboZoom.Name" xml:space="preserve">
+    <value>toolStripComboZoom</value>
+  </data>
+  <data name="&gt;&gt;toolStripComboZoom.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripZoomIn.Name" xml:space="preserve">
+    <value>toolStripZoomIn</value>
+  </data>
+  <data name="&gt;&gt;toolStripZoomIn.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripZoomOut.Name" xml:space="preserve">
+    <value>toolStripZoomOut</value>
+  </data>
+  <data name="&gt;&gt;toolStripZoomOut.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator3.Name" xml:space="preserve">
+    <value>toolStripSeparator3</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripRotateLeft.Name" xml:space="preserve">
+    <value>toolStripRotateLeft</value>
+  </data>
+  <data name="&gt;&gt;toolStripRotateLeft.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripRotateRight.Name" xml:space="preserve">
+    <value>toolStripRotateRight</value>
+  </data>
+  <data name="&gt;&gt;toolStripRotateRight.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator4.Name" xml:space="preserve">
+    <value>toolStripSeparator4</value>
+  </data>
+  <data name="&gt;&gt;toolStripSeparator4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolStripPrint.Name" xml:space="preserve">
+    <value>toolStripPrint</value>
+  </data>
+  <data name="&gt;&gt;toolStripPrint.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripButton, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;faxWatcher.Name" xml:space="preserve">
+    <value>faxWatcher</value>
+  </data>
+  <data name="&gt;&gt;faxWatcher.Type" xml:space="preserve">
+    <value>System.IO.FileSystemWatcher, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>DocControl</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

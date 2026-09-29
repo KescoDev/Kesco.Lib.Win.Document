@@ -1,0 +1,1018 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias = "System.Windows.Forms" name = "System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <assembly alias = "System.Drawing" name = "System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <assembly alias = "mscorlib" name = "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+
+  <data name="label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 22</value>
+  </data>
+  <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 18</value>
+  </data>
+  <data name="label1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="label1.Text" xml:space="preserve">
+    <value>Type:</value>
+  </data>
+  <data name="&gt;&gt;label1.Name" xml:space="preserve">
+    <value>label1</value>
+  </data>
+  <data name="&gt;&gt;label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label1.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;label1.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="number.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 112</value>
+  </data>
+  <data name="number.MaxLength" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="number.Size" type="System.Drawing.Size, System.Drawing">
+    <value>231, 22</value>
+  </data>
+  <data name="number.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;number.Name" xml:space="preserve">
+    <value>number</value>
+  </data>
+  <data name="&gt;&gt;number.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;number.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;number.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="textBox1.AutoCompleteCustomSource" xml:space="preserve">
+    <value>no</value>
+  </data>
+  <data name="textBox1.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="textBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 83</value>
+  </data>
+  <data name="textBox1.MaxLength" type="System.Int32, mscorlib">
+    <value>100</value>
+  </data>
+  <data name="textBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>231, 22</value>
+  </data>
+  <data name="textBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <metadata name="toolTip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>183, 17</value>
+  </metadata>
+  <data name="textBox1.ToolTip" xml:space="preserve">
+    <value>Document has name different from the type</value>
+  </data>
+  <data name="&gt;&gt;textBox1.Name" xml:space="preserve">
+    <value>textBox1</value>
+  </data>
+  <data name="&gt;&gt;textBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox1.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;textBox1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="checkBoxName.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="checkBoxName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="checkBoxName.CheckAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleRight</value>
+  </data>
+  <data name="checkBoxName.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="checkBoxName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkBoxName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>38, 63</value>
+  </data>
+  <data name="checkBoxName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 20</value>
+  </data>
+  <data name="checkBoxName.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="checkBoxName.Text" xml:space="preserve">
+    <value>Document has name different from the type</value>
+  </data>
+  <data name="checkBoxName.ToolTip" xml:space="preserve">
+    <value>Title of the original document does not meet the specified type</value>
+  </data>
+  <data name="&gt;&gt;checkBoxName.Name" xml:space="preserve">
+    <value>checkBoxName</value>
+  </data>
+  <data name="&gt;&gt;checkBoxName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBoxName.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;checkBoxName.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="checkBoxNoNumber.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="checkBoxNoNumber.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkBoxNoNumber.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 138</value>
+  </data>
+  <data name="checkBoxNoNumber.Size" type="System.Drawing.Size, System.Drawing">
+    <value>200, 20</value>
+  </data>
+  <data name="checkBoxNoNumber.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="checkBoxNoNumber.Text" xml:space="preserve">
+    <value>the document has no number</value>
+  </data>
+  <data name="&gt;&gt;checkBoxNoNumber.Name" xml:space="preserve">
+    <value>checkBoxNoNumber</value>
+  </data>
+  <data name="&gt;&gt;checkBoxNoNumber.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBoxNoNumber.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;checkBoxNoNumber.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="dateBlock.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 162</value>
+  </data>
+  <data name="dateBlock.Size" type="System.Drawing.Size, System.Drawing">
+    <value>231, 23</value>
+  </data>
+  <data name="dateBlock.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;dateBlock.Name" xml:space="preserve">
+    <value>dateBlock</value>
+  </data>
+  <data name="&gt;&gt;dateBlock.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Blocks.DateBlock, Document, Version=1.0.9293.24620, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;dateBlock.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;dateBlock.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="label2.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 115</value>
+  </data>
+  <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 19</value>
+  </data>
+  <data name="label2.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value>Number:</value>
+  </data>
+  <data name="&gt;&gt;label2.Name" xml:space="preserve">
+    <value>label2</value>
+  </data>
+  <data name="&gt;&gt;label2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label2.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;label2.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="label4.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 168</value>
+  </data>
+  <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>67, 19</value>
+  </data>
+  <data name="label4.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Date:</value>
+  </data>
+  <data name="&gt;&gt;label4.Name" xml:space="preserve">
+    <value>label4</value>
+  </data>
+  <data name="&gt;&gt;label4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;label4.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;label4.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="buttonChange.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="buttonChange.Location" type="System.Drawing.Point, System.Drawing">
+    <value>233, 16</value>
+  </data>
+  <data name="buttonChange.Size" type="System.Drawing.Size, System.Drawing">
+    <value>86, 27</value>
+  </data>
+  <data name="buttonChange.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="buttonChange.Text" xml:space="preserve">
+    <value>Change</value>
+  </data>
+  <data name="buttonChange.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;buttonChange.Name" xml:space="preserve">
+    <value>buttonChange</value>
+  </data>
+  <data name="&gt;&gt;buttonChange.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonChange.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;buttonChange.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="docTypeBlock.Location" type="System.Drawing.Point, System.Drawing">
+    <value>86, 9</value>
+  </data>
+  <data name="docTypeBlock.Size" type="System.Drawing.Size, System.Drawing">
+    <value>231, 48</value>
+  </data>
+  <data name="docTypeBlock.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;docTypeBlock.Name" xml:space="preserve">
+    <value>docTypeBlock</value>
+  </data>
+  <data name="&gt;&gt;docTypeBlock.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Blocks.DocTypeBlock, Document, Version=1.0.9293.24620, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;docTypeBlock.Parent" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;docTypeBlock.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="groupDocument.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 0</value>
+  </data>
+  <data name="groupDocument.Size" type="System.Drawing.Size, System.Drawing">
+    <value>326, 197</value>
+  </data>
+  <data name="groupDocument.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="groupDocument.Text" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="&gt;&gt;groupDocument.Name" xml:space="preserve">
+    <value>groupDocument</value>
+  </data>
+  <data name="&gt;&gt;groupDocument.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupDocument.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupDocument.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="description.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="description.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 18</value>
+  </data>
+  <data name="description.MaxLength" type="System.Int32, mscorlib">
+    <value>500</value>
+  </data>
+  <data name="description.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="description.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 62</value>
+  </data>
+  <data name="description.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;description.Name" xml:space="preserve">
+    <value>description</value>
+  </data>
+  <data name="&gt;&gt;description.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;description.Parent" xml:space="preserve">
+    <value>groupDescription</value>
+  </data>
+  <data name="&gt;&gt;description.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="personBlock.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="personBlock.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 18</value>
+  </data>
+  <data name="personBlock.Size" type="System.Drawing.Size, System.Drawing">
+    <value>320, 111</value>
+  </data>
+  <data name="personBlock.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;personBlock.Name" xml:space="preserve">
+    <value>personBlock</value>
+  </data>
+  <data name="&gt;&gt;personBlock.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Blocks.PersonBlock, Document, Version=1.0.9293.24620, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;personBlock.Parent" xml:space="preserve">
+    <value>groupPersons</value>
+  </data>
+  <data name="&gt;&gt;personBlock.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="groupPersons.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 197</value>
+  </data>
+  <data name="groupPersons.Size" type="System.Drawing.Size, System.Drawing">
+    <value>326, 132</value>
+  </data>
+  <data name="groupPersons.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="groupPersons.Text" xml:space="preserve">
+    <value>Persons</value>
+  </data>
+  <data name="&gt;&gt;groupPersons.Name" xml:space="preserve">
+    <value>groupPersons</value>
+  </data>
+  <data name="&gt;&gt;groupPersons.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupPersons.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupPersons.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="checkMain.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkMain.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 333</value>
+  </data>
+  <data name="checkMain.Size" type="System.Drawing.Size, System.Drawing">
+    <value>153, 19</value>
+  </data>
+  <data name="checkMain.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="checkMain.Text" xml:space="preserve">
+    <value>Make main</value>
+  </data>
+  <data name="&gt;&gt;checkMain.Name" xml:space="preserve">
+    <value>checkMain</value>
+  </data>
+  <data name="&gt;&gt;checkMain.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkMain.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkMain.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="archiveLabel.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="archiveLabel.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 65</value>
+  </data>
+  <data name="archiveLabel.Size" type="System.Drawing.Size, System.Drawing">
+    <value>86, 18</value>
+  </data>
+  <data name="archiveLabel.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="archiveLabel.Text" xml:space="preserve">
+    <value>Depository:</value>
+  </data>
+  <data name="&gt;&gt;archiveLabel.Name" xml:space="preserve">
+    <value>archiveLabel</value>
+  </data>
+  <data name="&gt;&gt;archiveLabel.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;archiveLabel.Parent" xml:space="preserve">
+    <value>groupImage</value>
+  </data>
+  <data name="&gt;&gt;archiveLabel.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="buttonSelectArchive.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="buttonSelectArchive.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="buttonSelectArchive.Location" type="System.Drawing.Point, System.Drawing">
+    <value>278, 65</value>
+  </data>
+  <data name="buttonSelectArchive.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 26</value>
+  </data>
+  <data name="buttonSelectArchive.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="buttonSelectArchive.Text" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="&gt;&gt;buttonSelectArchive.Name" xml:space="preserve">
+    <value>buttonSelectArchive</value>
+  </data>
+  <data name="&gt;&gt;buttonSelectArchive.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonSelectArchive.Parent" xml:space="preserve">
+    <value>groupImage</value>
+  </data>
+  <data name="&gt;&gt;buttonSelectArchive.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="labelScanDate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="labelScanDate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 18</value>
+  </data>
+  <data name="labelScanDate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>336, 17</value>
+  </data>
+  <data name="labelScanDate.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="labelScanDate.Text" xml:space="preserve">
+    <value>Date of receive:   </value>
+  </data>
+  <data name="&gt;&gt;labelScanDate.Name" xml:space="preserve">
+    <value>labelScanDate</value>
+  </data>
+  <data name="&gt;&gt;labelScanDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labelScanDate.Parent" xml:space="preserve">
+    <value>groupImage</value>
+  </data>
+  <data name="&gt;&gt;labelScanDate.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="archive.Location" type="System.Drawing.Point, System.Drawing">
+    <value>96, 65</value>
+  </data>
+  <data name="archive.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="archive.Size" type="System.Drawing.Size, System.Drawing">
+    <value>173, 26</value>
+  </data>
+  <data name="archive.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="archive.Text" xml:space="preserve">
+    <value>[Not selected]</value>
+  </data>
+  <data name="&gt;&gt;archive.Name" xml:space="preserve">
+    <value>archive</value>
+  </data>
+  <data name="&gt;&gt;archive.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;archive.Parent" xml:space="preserve">
+    <value>groupImage</value>
+  </data>
+  <data name="&gt;&gt;archive.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="original.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="original.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 37</value>
+  </data>
+  <data name="original.Size" type="System.Drawing.Size, System.Drawing">
+    <value>124, 18</value>
+  </data>
+  <data name="original.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="original.Text" xml:space="preserve">
+    <value>Have original</value>
+  </data>
+  <data name="&gt;&gt;original.Name" xml:space="preserve">
+    <value>original</value>
+  </data>
+  <data name="&gt;&gt;original.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;original.Parent" xml:space="preserve">
+    <value>groupImage</value>
+  </data>
+  <data name="&gt;&gt;original.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="groupImage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>336, 83</value>
+  </data>
+  <data name="groupImage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>365, 120</value>
+  </data>
+  <data name="groupImage.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="groupImage.Text" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="&gt;&gt;groupImage.Name" xml:space="preserve">
+    <value>groupImage</value>
+  </data>
+  <data name="&gt;&gt;groupImage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupImage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupImage.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="checkAddToWork.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkAddToWork.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 354</value>
+  </data>
+  <data name="checkAddToWork.Size" type="System.Drawing.Size, System.Drawing">
+    <value>259, 19</value>
+  </data>
+  <data name="checkAddToWork.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="checkAddToWork.Text" xml:space="preserve">
+    <value>Add to work</value>
+  </data>
+  <data name="&gt;&gt;checkAddToWork.Name" xml:space="preserve">
+    <value>checkAddToWork</value>
+  </data>
+  <data name="&gt;&gt;checkAddToWork.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkAddToWork.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkAddToWork.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="checkSendMessage.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkSendMessage.Location" type="System.Drawing.Point, System.Drawing">
+    <value>398, 342</value>
+  </data>
+  <data name="checkSendMessage.Size" type="System.Drawing.Size, System.Drawing">
+    <value>260, 18</value>
+  </data>
+  <data name="checkSendMessage.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="checkSendMessage.Text" xml:space="preserve">
+    <value>Send message</value>
+  </data>
+  <data name="&gt;&gt;checkSendMessage.Name" xml:space="preserve">
+    <value>checkSendMessage</value>
+  </data>
+  <data name="&gt;&gt;checkSendMessage.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkSendMessage.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkSendMessage.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="groupDescription.Location" type="System.Drawing.Point, System.Drawing">
+    <value>336, 0</value>
+  </data>
+  <data name="groupDescription.Size" type="System.Drawing.Size, System.Drawing">
+    <value>365, 83</value>
+  </data>
+  <data name="groupDescription.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="groupDescription.Text" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="&gt;&gt;groupDescription.Name" xml:space="preserve">
+    <value>groupDescription</value>
+  </data>
+  <data name="&gt;&gt;groupDescription.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupDescription.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupDescription.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="checkTemplate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkTemplate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>398, 360</value>
+  </data>
+  <data name="checkTemplate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>260, 18</value>
+  </data>
+  <data name="checkTemplate.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="checkTemplate.Text" xml:space="preserve">
+    <value>Use as template</value>
+  </data>
+  <data name="&gt;&gt;checkTemplate.Name" xml:space="preserve">
+    <value>checkTemplate</value>
+  </data>
+  <data name="&gt;&gt;checkTemplate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkTemplate.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkTemplate.ZOrder" xml:space="preserve">
+    <value>13</value>
+  </data>
+  <data name="checkGotoDoc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkGotoDoc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 373</value>
+  </data>
+  <data name="checkGotoDoc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>307, 18</value>
+  </data>
+  <data name="checkGotoDoc.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="checkGotoDoc.Text" xml:space="preserve">
+    <value>Goto document after save</value>
+  </data>
+  <data name="&gt;&gt;checkGotoDoc.Name" xml:space="preserve">
+    <value>checkGotoDoc</value>
+  </data>
+  <data name="&gt;&gt;checkGotoDoc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkGotoDoc.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkGotoDoc.ZOrder" xml:space="preserve">
+    <value>14</value>
+  </data>
+  <data name="docLinksBlock.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="docLinksBlock.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 18</value>
+  </data>
+  <data name="docLinksBlock.Size" type="System.Drawing.Size, System.Drawing">
+    <value>359, 107</value>
+  </data>
+  <data name="docLinksBlock.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;docLinksBlock.Name" xml:space="preserve">
+    <value>docLinksBlock</value>
+  </data>
+  <data name="&gt;&gt;docLinksBlock.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Blocks.DocLinksBlock, Document, Version=1.0.9293.24620, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;docLinksBlock.Parent" xml:space="preserve">
+    <value>groupLinks</value>
+  </data>
+  <data name="&gt;&gt;docLinksBlock.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="groupLinks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>336, 204</value>
+  </data>
+  <data name="groupLinks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>365, 128</value>
+  </data>
+  <data name="groupLinks.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="groupLinks.Text" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="&gt;&gt;groupLinks.Name" xml:space="preserve">
+    <value>groupLinks</value>
+  </data>
+  <data name="&gt;&gt;groupLinks.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupLinks.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupLinks.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="checkBoxProtected.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="checkBoxProtected.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkBoxProtected.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 391</value>
+  </data>
+  <data name="checkBoxProtected.Size" type="System.Drawing.Size, System.Drawing">
+    <value>385, 19</value>
+  </data>
+  <data name="checkBoxProtected.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="checkBoxProtected.Text" xml:space="preserve">
+    <value>Give the documents right on sending only </value>
+  </data>
+  <data name="&gt;&gt;checkBoxProtected.Name" xml:space="preserve">
+    <value>checkBoxProtected</value>
+  </data>
+  <data name="&gt;&gt;checkBoxProtected.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBoxProtected.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkBoxProtected.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <metadata name="contextMenuOpenDocs.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="checkBoxOpenDoc.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="checkBoxOpenDoc.Location" type="System.Drawing.Point, System.Drawing">
+    <value>398, 378</value>
+  </data>
+  <data name="checkBoxOpenDoc.Size" type="System.Drawing.Size, System.Drawing">
+    <value>260, 19</value>
+  </data>
+  <data name="checkBoxOpenDoc.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="checkBoxOpenDoc.Text" xml:space="preserve">
+    <value>Open in new window</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOpenDoc.Name" xml:space="preserve">
+    <value>checkBoxOpenDoc</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOpenDoc.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOpenDoc.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;checkBoxOpenDoc.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <metadata name="backgroundWorker1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>275, 17</value>
+  </metadata>
+  <data name="newWindowDocumentButton.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="newWindowDocumentButton.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="newWindowDocumentButton.ImageIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="newWindowDocumentButton.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="newWindowDocumentButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 419</value>
+  </data>
+  <data name="newWindowDocumentButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>30, 29</value>
+  </data>
+  <data name="newWindowDocumentButton.TabIndex" type="System.Int32, mscorlib">
+    <value>16</value>
+  </data>
+  <data name="newWindowDocumentButton.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;newWindowDocumentButton.Name" xml:space="preserve">
+    <value>newWindowDocumentButton</value>
+  </data>
+  <data name="&gt;&gt;newWindowDocumentButton.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.Document.Controls.NewWindowDocumentButton, Document, Version=1.0.9293.24620, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;newWindowDocumentButton.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;newWindowDocumentButton.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleBaseSize" type="System.Drawing.Size, System.Drawing">
+    <value>6, 15</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>710, 459</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Saving document to archive</value>
+  </data>
+  <data name="&gt;&gt;contextMenuOpenDocs.Name" xml:space="preserve">
+    <value>contextMenuOpenDocs</value>
+  </data>
+  <data name="&gt;&gt;contextMenuOpenDocs.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ContextMenu, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;toolTip1.Name" xml:space="preserve">
+    <value>toolTip1</value>
+  </data>
+  <data name="&gt;&gt;toolTip1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolTip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;backgroundWorker1.Name" xml:space="preserve">
+    <value>backgroundWorker1</value>
+  </data>
+  <data name="&gt;&gt;backgroundWorker1.Type" xml:space="preserve">
+    <value>System.ComponentModel.BackgroundWorker, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>AddDBDocDialog</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>Kesco.Lib.Win.FreeDialog, Win, Version=1.0.9293.24093, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+</root>

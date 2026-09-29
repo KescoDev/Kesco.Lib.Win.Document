@@ -1,0 +1,2421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props" Condition="Exists('..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props')" />
+  <Import Project="..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props" Condition="Exists('..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props')" />
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{07FA207B-DD6A-4376-821D-C76EEB4E9988}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>Document</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Kesco.Lib.Win.Document</RootNamespace>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <PublishUrl>http://localhost/Document/</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DocumentationFile>
+    </DocumentationFile>
+    <DebugSymbols>true</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn>
+    </NoWarn>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>full</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>..\_Release\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>TRACE</DefineConstants>
+    <DocumentationFile>
+    </DocumentationFile>
+    <DebugSymbols>false</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn>
+    </NoWarn>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>none</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <BaseAddress>285212672</BaseAddress>
+    <FileAlignment>4096</FileAlignment>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <BaseAddress>285212672</BaseAddress>
+    <Optimize>true</Optimize>
+    <FileAlignment>4096</FileAlignment>
+    <PlatformTarget>x64</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <BaseAddress>285212672</BaseAddress>
+    <FileAlignment>4096</FileAlignment>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <WarningLevel>4</WarningLevel>
+    <CheckForOverflowUnderflow>true</CheckForOverflowUnderflow>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <OutputPath>..\_Release\</OutputPath>
+    <BaseIntermediateOutputPath>..\_Obj\Document\</BaseIntermediateOutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <BaseAddress>285212672</BaseAddress>
+    <Optimize>true</Optimize>
+    <FileAlignment>4096</FileAlignment>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kesco.Lib.Win.Data\Kesco.Lib.Win.Data.csproj">
+      <Project>{88C502A2-4FCD-4D27-9D6D-74ED1A5F3C8F}</Project>
+      <Name>Kesco.Lib.Win.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Win.DocumentImageEditor\DocumentImageEditorControl.csproj">
+      <Project>{5c146573-5b6f-422f-a538-c7da7a6219b1}</Project>
+      <Name>DocumentImageEditorControl</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Win.Log\Kesco.Lib.Log.csproj">
+      <Project>{fc924b22-160a-4f7f-98eb-63e420de694e}</Project>
+      <Name>Kesco.Lib.Log</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Win.Win\Kesco.Lib.Win.csproj">
+      <Project>{9B40FE2D-9949-4151-BE04-7A17B522FF04}</Project>
+      <Name>Kesco.Lib.Win</Name>
+    </ProjectReference>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.5.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Exchange.WebServices, Version=15.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Exchange.WebServices.2.2\lib\40\Microsoft.Exchange.WebServices.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Exchange.WebServices.Auth, Version=15.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Exchange.WebServices.2.2\lib\40\Microsoft.Exchange.WebServices.Auth.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Core.1.1.2\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="MSDN.HtmlEditorControl, Version=2.0.6907.27964, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\_Assemblies\MSDN.HtmlEditorControl.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfiumViewer, Version=2.13.0.0, Culture=neutral, PublicKeyToken=91e4789cfb0609e0, processorArchitecture=MSIL">
+      <HintPath>..\packages\PdfiumViewer.2.13.0.0\lib\net20\PdfiumViewer.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Management">
+      <Name>System.Management</Name>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <COMReference Include="UDC">
+      <Guid>{729D6DDE-DEB2-4C4D-AD35-DE53F9D61884}</Guid>
+      <VersionMajor>6</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <ProjectReference Include="..\Kesco.Lib.Win.Error\Kesco.Lib.Win.Error.csproj">
+      <Project>{A6E0282A-D134-40DD-8EFA-A3F6332B4EDD}</Project>
+      <Name>Kesco.Lib.Win.Error</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Win.Options\Kesco.Lib.Win.Options.csproj">
+      <Project>{CBBF95B6-E6B1-4315-A94C-63C6743AA7C8}</Project>
+      <Name>Kesco.Lib.Win.Options</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Win.Receive\Kesco.Lib.Win.Receive.csproj">
+      <Project>{6990228A-4238-4B89-9D68-E28630703FF2}</Project>
+      <Name>Kesco.Lib.Win.Receive</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Win.PrintReport\Kesco.Lib.Win.PrintReport.csproj">
+      <Project>{9C032DF2-BE3C-4BDB-9738-CEAC345BD838}</Project>
+      <Name>Kesco.Lib.Win.PrintReport</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Runtime.Serialization">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.ServiceModel">
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Blocks\PersonSearchBlock.en.resx">
+      <DependentUpon>PersonSearchBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonSearchBlock.et.resx">
+      <DependentUpon>PersonSearchBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonSearchBlock.ru.resx">
+      <DependentUpon>PersonSearchBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Classes\TreeView3Checkers.resx">
+      <DependentUpon>TreeView3Checkers.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\AttachmentsCollectionControl.en.resx">
+      <DependentUpon>AttachmentsCollectionControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\AttachmentsCollectionControl.et.resx">
+      <DependentUpon>AttachmentsCollectionControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\AttachmentsCollectionControl.ru.resx">
+      <DependentUpon>AttachmentsCollectionControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CheckebleImageLinkLabel.resx">
+      <DependentUpon>CheckebleImageLinkLabel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\ContactControl.en.resx">
+      <DependentUpon>ContactControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\ContactControl.et.resx">
+      <DependentUpon>ContactControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\ContactControl.ru.resx">
+      <DependentUpon>ContactControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DocViewImageEditor.en.resx">
+      <DependentUpon>DocViewImageEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DocViewImageEditor.et.resx">
+      <DependentUpon>DocViewImageEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DocViewImageEditor.ru.resx">
+      <DependentUpon>DocViewImageEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SelectImagesControl.en.resx">
+      <DependentUpon>SelectImagesControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SelectImagesControl.et.resx">
+      <DependentUpon>SelectImagesControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SelectImagesControl.resx">
+      <DependentUpon>SelectImagesControl.cs</DependentUpon>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>SelectImagesControl.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SelectImagesControl.ru.resx">
+      <DependentUpon>SelectImagesControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateDownloadControl.en.resx">
+      <DependentUpon>CreateDownloadControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateDownloadControl.et.resx">
+      <DependentUpon>CreateDownloadControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateDownloadControl.resx">
+      <DependentUpon>CreateDownloadControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateDownloadControl.ru.resx">
+      <DependentUpon>CreateDownloadControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateEmailControl.en.resx">
+      <DependentUpon>CreateEmailControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateEmailControl.et.resx">
+      <DependentUpon>CreateEmailControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateEmailControl.resx">
+      <DependentUpon>CreateEmailControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CreateEmailControl.ru.resx">
+      <DependentUpon>CreateEmailControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\LinkedDocumentsTreeViewControl.en.resx">
+      <DependentUpon>LinkedDocumentsTreeViewControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\LinkedDocumentsTreeViewControl.et.resx">
+      <DependentUpon>LinkedDocumentsTreeViewControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\LinkedDocumentsTreeViewControl.ru.resx">
+      <DependentUpon>LinkedDocumentsTreeViewControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\TextEditControlA.resx">
+      <DependentUpon>TextEditControlA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckDateDialog.en.resx">
+      <DependentUpon>CheckDateDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckDateDialog.et.resx">
+      <DependentUpon>CheckDateDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckDateDialog.resx">
+      <DependentUpon>CheckDateDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckDateDialog.ru.resx">
+      <DependentUpon>CheckDateDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialogCountry.en.resx">
+      <DependentUpon>CheckTypeDialogCountry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialogCountry.et.resx">
+      <DependentUpon>CheckTypeDialogCountry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialogCountry.resx">
+      <DependentUpon>CheckTypeDialogCountry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialogCountry.ru.resx">
+      <DependentUpon>CheckTypeDialogCountry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CorrectImageBeforeSavingDialog.en.resx">
+      <DependentUpon>CorrectImageBeforeSavingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CorrectImageBeforeSavingDialog.et.resx">
+      <DependentUpon>CorrectImageBeforeSavingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CorrectImageBeforeSavingDialog.ru.resx">
+      <DependentUpon>CorrectImageBeforeSavingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\InputDialog.resx">
+      <DependentUpon>InputDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\InputDialog.ru.resx">
+      <DependentUpon>InputDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\RejectedDocumentsNotifyDialog.en.resx">
+      <DependentUpon>RejectedDocumentsNotifyDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\RejectedDocumentsNotifyDialog.et.resx">
+      <DependentUpon>RejectedDocumentsNotifyDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\RejectedDocumentsNotifyDialog.ru.resx">
+      <DependentUpon>RejectedDocumentsNotifyDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LinkedDocumentsSelectDialog.en.resx">
+      <DependentUpon>LinkedDocumentsSelectDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LinkedDocumentsSelectDialog.et.resx">
+      <DependentUpon>LinkedDocumentsSelectDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LinkedDocumentsSelectDialog.ru.resx">
+      <DependentUpon>LinkedDocumentsSelectDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SaveChangesDialog.en.resx">
+      <DependentUpon>SaveChangesDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SaveChangesDialog.et.resx">
+      <DependentUpon>SaveChangesDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SaveChangesDialog.resx">
+      <DependentUpon>SaveChangesDialog.cs</DependentUpon>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>SaveChangesDialog.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SaveChangesDialog.ru.resx">
+      <DependentUpon>SaveChangesDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SavePartDialog.resx">
+      <DependentUpon>SavePartDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendDocumentsFromArchiveDialog.en.resx">
+      <DependentUpon>SendDocumentsFromArchiveDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendDocumentsFromArchiveDialog.et.resx">
+      <DependentUpon>SendDocumentsFromArchiveDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendDocumentsFromArchiveDialog.resx">
+      <DependentUpon>SendDocumentsFromArchiveDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendDocumentsFromArchiveDialog.ru.resx">
+      <DependentUpon>SendDocumentsFromArchiveDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипПечатнойФормыSearchForm.et.resx">
+      <DependentUpon>ТипПечатнойФормыSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\SpreadOutHowSearchForm.en.resx">
+      <DependentUpon>SpreadOutHowSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\SpreadOutHowSearchForm.et.resx">
+      <DependentUpon>SpreadOutHowSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\SpreadOutHowSearchForm.resx">
+      <DependentUpon>SpreadOutHowSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\SpreadOutHowSearchForm.ru.resx">
+      <DependentUpon>SpreadOutHowSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StringResources.ru.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Web References\EWSMail\AddDelegateResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\ApplyConversationActionResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\ConvertIdResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\CopyFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\CopyItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\CreateAttachmentResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\CreateFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\CreateItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\CreateManagedFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\CreateUserConfigurationResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\DeleteAttachmentResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\DeleteFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\DeleteItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\DeleteUserConfigurationResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\DisconnectPhoneCallResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\EmptyFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\ExpandDLResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\ExportItemsResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\FindConversationResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\FindFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\FindItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\FindMessageTrackingReportResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetAttachmentResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetDelegateResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetEventsResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetInboxRulesResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetMailTipsResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetMessageTrackingReportResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetPasswordExpirationDateResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetPhoneCallInformationResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetRoomListsResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetRoomsResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetServerTimeZonesResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetServiceConfigurationResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetSharingFolderResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetSharingMetadataResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetStreamingEventsResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetUserAvailabilityResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetUserConfigurationResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\GetUserOofSettingsResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\messages.xsd" />
+    <None Include="Web References\EWSMail\MoveFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\MoveItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\PlayOnPhoneResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\EWSMail\RefreshSharingFolderResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\RemoveDelegateResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\ResolveNamesResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\SendItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\Services.wsdl" />
+    <None Include="Web References\EWSMail\SetUserOofSettingsResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\SubscribeResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\SyncFolderHierarchyResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\SyncFolderItemsResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\types.xsd" />
+    <None Include="Web References\EWSMail\UnsubscribeResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\UpdateDelegateResponseMessageType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\UpdateFolderResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\UpdateInboxRulesResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\UpdateItemResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\EWSMail\UpdateUserConfigurationResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <Compile Include="Blocks\BlockEvent.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Blocks\DateBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\DocBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\DocLinksBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\DocTypeBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\EmployeeBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\Parsers\DocTypeParser.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Blocks\Parsers\EmployeeParser.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Blocks\Parsers\Parser.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Blocks\PersonBaseBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\PersonBaseBlock.Designer.cs">
+      <DependentUpon>PersonBaseBlock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Blocks\PersonBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\PersonBoolBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\PersonSearchBlock.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\PersonSearchBlock_1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Blocks\PersonSearchBlock_1.designer.cs">
+      <DependentUpon>PersonSearchBlock_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Checkers\RunCom.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Checkers\TestPrinter.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Classes\CompactDictionaryWithPriority.cs" />
+    <Compile Include="Classes\CommandBackgroundWorker.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Classes\DocumentImageEditorLogger.cs" />
+    <Compile Include="Classes\ImageVirtualRotationDictionary.cs" />
+    <Compile Include="Classes\LinkAndProtocolHolder.cs" />
+    <Compile Include="Classes\LinksClass.cs" />
+    <Compile Include="Classes\SynchronizedObservableCollectionOfCollections.cs" />
+    <Compile Include="Classes\Tag.cs" />
+    <Compile Include="Classes\RotateTransition.cs" />
+    <Compile Include="Classes\TreeView3Checkers.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\DocumentModelBase.cs" />
+    <Compile Include="Components\DocumentModelItemBase.cs" />
+    <Compile Include="Components\DocumentsCollection.cs" />
+    <Compile Include="Components\DocumentModel.cs" />
+    <Compile Include="Components\DocumentModelItem.cs" />
+    <Compile Include="Components\ContactHolder.cs" />
+    <Compile Include="Components\DocControlComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\DocumentIdentifier.cs" />
+    <Compile Include="Components\ImageIdentifier.cs" />
+    <Compile Include="Components\ImageToSendLogParameters.cs" />
+    <Compile Include="Components\ImageToSendSaveParameters.cs" />
+    <Compile Include="Components\DocumentModelItemToSend.cs" />
+    <Compile Include="Components\DocumentModelToSend.cs" />
+    <Compile Include="Components\DocumentComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SaveFaxComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SaveFaxInComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SaveFaxOutComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SaveFromImageComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SaveFromScanerComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SavePartComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SaveScanerComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Components\SaveToArchiveComponent.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\DocImageCorrectionBeforSavingEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\DocViewImageEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\AttachmentsCollectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\CCBoxItem.cs" />
+    <Compile Include="Controls\CheckControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckedComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ContactControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\DocControlImageEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\RichTextBoxContact.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\RichTextBoxContact.Designer.cs">
+      <DependentUpon>RichTextBoxContact.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SelectImagesControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\CreateDownloadControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\CreateEmailControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\LinkedDocumentsTreeViewControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\LinkLabelEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\DocControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\HoverLinkLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckebleImageLinkLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckebleImageLinkLabel.Designer.cs">
+      <DependentUpon>CheckebleImageLinkLabel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MenuList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\NewWindowDocumentButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\NewWindowDocumentButton.Designer.cs">
+      <DependentUpon>NewWindowDocumentButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SearchHTMLRepresentation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\PopUpListBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\RichTextBoxEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SendFromArchiveDialogImageEditor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\SignDocumentPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\SignDocumentPanel.Designer.cs">
+      <DependentUpon>SignDocumentPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\TextEditControlA.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\TextEditControlA.designer.cs">
+      <DependentUpon>TextEditControlA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ToolTopItem.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Controls\TransactionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\FlexibleFlowLayoutPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Dialogs\CorrectImageBeforeSavingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\PrintDialogs\PanelSelectionMultipleForPrintDialog.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Dialogs\RejectedDocumentsNotifyDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\LinkedDocumentsSelectDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\SendDocumentsFromArchiveDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\SendDocumentsFromArchiveDialogExtensions.cs" />
+    <Compile Include="DocDisplay.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dialogs\AddDBDocDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\AddDBDocDialog.Designer.cs">
+      <DependentUpon>AddDBDocDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\CheckDateDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\CheckDateDialog.designer.cs">
+      <DependentUpon>CheckDateDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\CheckedControlCollection.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dialogs\CheckTypeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\CheckTypeDialog.Designer.cs">
+      <DependentUpon>CheckTypeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\CheckTypeDialogCountry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\CheckTypeDialogCountry.Designer.cs">
+      <DependentUpon>CheckTypeDialogCountry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\InputDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\InputDialog.Designer.cs">
+      <DependentUpon>InputDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\LoopLinkDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\LoopLinkDialog.Designer.cs">
+      <DependentUpon>LoopLinkDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\PrintDialogs\DocPrintDialog.Designer.cs">
+      <DependentUpon>DocPrintDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\PrintDialogs\NoDoubleClickAutoCheckListView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Dialogs\PrintDialogs\PrintAllFoldersType.cs" />
+    <Compile Include="Dialogs\PrintDialogs\PrinterInfo.cs" />
+    <Compile Include="Dialogs\PrintDialogs\PrintOrientation.cs" />
+    <Compile Include="Dialogs\PrintDialogs\PrintScale.cs" />
+    <Compile Include="Dialogs\ProhibitionDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\ProhibitionDialog.Designer.cs">
+      <DependentUpon>ProhibitionDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\SaveChangesDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DragDropper\DradDropCollection.cs" />
+    <Compile Include="DragDropper\DragDropper.cs" />
+    <Compile Include="DragDropper\DraggedData.cs" />
+    <Compile Include="DragDropper\FoldersDragDropState.cs" />
+    <Compile Include="DragDropper\IDraggedContent.cs" />
+    <Compile Include="DragDropper\LinkNameAndUrlCollection.cs" />
+    <Compile Include="DragDropper\LabelIndexCollection.cs" />
+    <Compile Include="DragDropper\StampCollection.cs" />
+    <Compile Include="Extentions\ControlExtention.cs" />
+    <Compile Include="Extentions\ObjectExtention.cs" />
+    <Compile Include="Grid\DocsDataGridColumnHeaderCell.cs" />
+    <Compile Include="Grid\SelectDataGrid.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="InfoArgs.cs" />
+    <Compile Include="Items\DoсListItem.cs" />
+    <Compile Include="Items\VarListItem\ConversationOccasion.cs" />
+    <Compile Include="Items\VarListItem\DownloadOccasion.cs" />
+    <Compile Include="Items\VarListItem\FaxOccasions.cs" />
+    <Compile Include="Items\VarListItem\Letter.cs" />
+    <Compile Include="Items\VarListItem\PrintOccasion.cs" />
+    <Compile Include="Items\VarListItem\EmailOccasion.cs" />
+    <Compile Include="Items\VarListItem\VariantType.cs" />
+    <Compile Include="Objects\TmpFile.cs" />
+    <Compile Include="PropertiesDialogs\PropertiesImageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PropertiesDialogs\PropertiesImageDialog.Designer.cs">
+      <DependentUpon>PropertiesImageDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Search\Dialogs\SpreadOutHowSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\ТипФайлаИзображенияSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectDocUniversalDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectImageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\NumberConfirmDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\NumberConfirmDialog.Designer.cs">
+      <DependentUpon>NumberConfirmDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Items\ToolStripSplitButtonCheckable.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MouseEventMessageFilter.cs" />
+    <Compile Include="Select\SelectSignEmployeeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectSignEmployeeDialog.Designer.cs">
+      <DependentUpon>SelectSignEmployeeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\DocUserListDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\EmpContacts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\LinkTypeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\MailingListEditDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\MailingListManageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\MailingListShareDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\MailingListShareDialog.Designer.cs">
+      <DependentUpon>MailingListShareDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\PersonContactDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\PrintDialogs\DocPrintDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\PrintDialogs\PrintEFormSelectDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\PrintDialogs\PrinterOp.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Dialogs\SavePartDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\SendMessageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\EnterQueryNameDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EnterStringDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DocumentEnvironment.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="GetFileType.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Items\BoolListItem.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Items\ListItem.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Items\PersonListItem.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Items\VarListItem\VarListItem.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ListViews\DelableListView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ListViews\SelectableColorListView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ObjectToString.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="OptionsDialogs\Base.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OptionsDialogs\SimpleText.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PersonWord.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="PrinterList.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="PrinterObjectClass.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="PropertiesDialogs\PropertiesDocImageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\AreasListSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\BaseSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\BusinessProjectListSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\DateIntervalSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\NumericIntervalSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\DefaultSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\EmployeeSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\EmployeeListSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\PersonListSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\PersonListNewSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\LinkedDokumentSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\TemplateListSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\TextSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\Text0SearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\TextListSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\TwoEmployeesListsSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\TypesListSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\БухгалтерииSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\КодДокументаSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\ЛицаSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\НомерSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\ТипДокументаSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\ТипДокумента_SearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\ТипПечатнойФормыSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\ТипПечатнойФормыSearchForm.Designer.cs">
+      <DependentUpon>ТипПечатнойФормыSearchForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Search\Dialogs\ТипыФиноперацийSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\Dialogs\ХранилищеSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\SearchOptionsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Search\SaveAsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectArchiveDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectDocDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectEmployeeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectPersonDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectPrintingFormDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectPrintingFormDialog.Designer.cs">
+      <DependentUpon>SelectPrintingFormDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Select\SelectSenderDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectServerDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectTypeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SelectTypeDialog.Designer.cs">
+      <DependentUpon>SelectTypeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Select\SelectUsedPersonDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Select\SimilarDocsDescriptionDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServerInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Slave.cs" />
+    <Compile Include="StringResources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>StringResources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="StringResources.et.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>StringResources.et.resx</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateClass.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="TextProcessor.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="UndoRedoCommands.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="UndoRedoStack.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Web References\EWSMail\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Win32.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <EmbeddedResource Include="Blocks\DateBlock.resx">
+      <DependentUpon>DateBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocBlock.en.resx">
+      <DependentUpon>DocBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocBlock.et.resx">
+      <DependentUpon>DocBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocBlock.resx">
+      <DependentUpon>DocBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocBlock.ru.resx">
+      <DependentUpon>DocBlock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocLinksBlock.en.resx">
+      <DependentUpon>DocLinksBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocLinksBlock.et.resx">
+      <DependentUpon>DocLinksBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocLinksBlock.resx">
+      <DependentUpon>DocLinksBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocLinksBlock.ru.resx">
+      <DependentUpon>DocLinksBlock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocTypeBlock.en.resx">
+      <DependentUpon>DocTypeBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocTypeBlock.et.resx">
+      <DependentUpon>DocTypeBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocTypeBlock.resx">
+      <DependentUpon>DocTypeBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\DocTypeBlock.ru.resx">
+      <DependentUpon>DocTypeBlock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\EmployeeBlock.en.resx">
+      <DependentUpon>EmployeeBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\EmployeeBlock.et.resx">
+      <DependentUpon>EmployeeBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\EmployeeBlock.resx">
+      <DependentUpon>EmployeeBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\EmployeeBlock.ru.resx">
+      <DependentUpon>EmployeeBlock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBaseBlock.resx">
+      <DependentUpon>PersonBaseBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBlock.en.resx">
+      <DependentUpon>PersonBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBlock.et.resx">
+      <DependentUpon>PersonBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBlock.resx">
+      <DependentUpon>PersonBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBlock.ru.resx">
+      <DependentUpon>PersonBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBoolBlock.en.resx">
+      <DependentUpon>PersonBoolBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBoolBlock.et.resx">
+      <DependentUpon>PersonBoolBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBoolBlock.resx">
+      <DependentUpon>PersonBoolBlock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonBoolBlock.ru.resx">
+      <DependentUpon>PersonBoolBlock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonSearchBlock_1.en.resx">
+      <DependentUpon>PersonSearchBlock_1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonSearchBlock_1.et.resx">
+      <DependentUpon>PersonSearchBlock_1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonSearchBlock_1.resx">
+      <DependentUpon>PersonSearchBlock_1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Blocks\PersonSearchBlock_1.ru.resx">
+      <DependentUpon>PersonSearchBlock_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CheckControl.resx">
+      <DependentUpon>CheckControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DocControl.en.resx">
+      <DependentUpon>DocControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DocControl.et.resx">
+      <DependentUpon>DocControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DocControl.resx">
+      <DependentUpon>DocControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DocControl.ru.resx">
+      <DependentUpon>DocControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\MenuList.en.resx">
+      <DependentUpon>MenuList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\MenuList.et.resx">
+      <DependentUpon>MenuList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\MenuList.resx">
+      <DependentUpon>MenuList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\MenuList.ru.resx">
+      <DependentUpon>MenuList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\NewWindowDocumentButton.resx">
+      <DependentUpon>NewWindowDocumentButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SearchHTMLRepresentation.resx">
+      <DependentUpon>SearchHTMLRepresentation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\PopUpListBox.resx">
+      <DependentUpon>PopUpListBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SignDocumentPanel.en.resx">
+      <DependentUpon>SignDocumentPanel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SignDocumentPanel.et.resx">
+      <DependentUpon>SignDocumentPanel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SignDocumentPanel.resx">
+      <DependentUpon>SignDocumentPanel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\SignDocumentPanel.ru.resx">
+      <DependentUpon>SignDocumentPanel.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\TransactionControl.en.resx">
+      <DependentUpon>TransactionControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\TransactionControl.et.resx">
+      <DependentUpon>TransactionControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\TransactionControl.resx">
+      <DependentUpon>TransactionControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\TransactionControl.ru.resx">
+      <DependentUpon>TransactionControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\AddDBDocDialog.en.resx">
+      <DependentUpon>AddDBDocDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\AddDBDocDialog.et.resx">
+      <DependentUpon>AddDBDocDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\AddDBDocDialog.resx">
+      <DependentUpon>AddDBDocDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\AddDBDocDialog.ru.resx">
+      <DependentUpon>AddDBDocDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialog.en.resx">
+      <DependentUpon>CheckTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialog.et.resx">
+      <DependentUpon>CheckTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialog.resx">
+      <DependentUpon>CheckTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\CheckTypeDialog.ru.resx">
+      <DependentUpon>CheckTypeDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\DocUserListDialog.ru.resx">
+      <DependentUpon>DocUserListDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\EnterQueryNameDialog.ru.resx">
+      <DependentUpon>EnterQueryNameDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LinkTypeDialog.ru.resx">
+      <DependentUpon>LinkTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LoopLinkDialog.en.resx">
+      <DependentUpon>LoopLinkDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LoopLinkDialog.et.resx">
+      <DependentUpon>LoopLinkDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LoopLinkDialog.resx">
+      <DependentUpon>LoopLinkDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LoopLinkDialog.ru.resx">
+      <DependentUpon>LoopLinkDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListEditDialog.ru.resx">
+      <DependentUpon>MailingListEditDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListManageDialog.ru.resx">
+      <DependentUpon>MailingListManageDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListShareDialog.ru.resx">
+      <DependentUpon>MailingListShareDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\NumberConfirmDialog.ru.resx">
+      <DependentUpon>NumberConfirmDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PersonContactDialog.ru.resx">
+      <DependentUpon>PersonContactDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\DocPrintDialog.ru.resx">
+      <DependentUpon>DocPrintDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\PrintEFormSelectDialog.ru.resx">
+      <DependentUpon>PrintEFormSelectDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\ProhibitionDialog.resx">
+      <DependentUpon>ProhibitionDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SavePartDialog.ru.resx">
+      <DependentUpon>SavePartDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendMessageDialog.et.resx">
+      <DependentUpon>SendMessageDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendMessageDialog.ru.resx">
+      <DependentUpon>SendMessageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterStringDialog.ru.resx">
+      <DependentUpon>EnterStringDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\Base.ru.resx">
+      <DependentUpon>Base.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\SimpleText.ru.resx">
+      <DependentUpon>SimpleText.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesDocImageDialog.ru.resx">
+      <DependentUpon>PropertiesDocImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesImageDialog.en.resx">
+      <DependentUpon>PropertiesImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesImageDialog.et.resx">
+      <DependentUpon>PropertiesImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesImageDialog.resx">
+      <DependentUpon>PropertiesImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesImageDialog.ru.resx">
+      <DependentUpon>PropertiesImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\AreasListSearchForm.ru.resx">
+      <DependentUpon>AreasListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BaseSearchForm.ru.resx">
+      <DependentUpon>BaseSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BusinessProjectListSearchForm.ru.resx">
+      <DependentUpon>BusinessProjectListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\DateIntervalSearchForm.ru.resx">
+      <DependentUpon>DateIntervalSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\NumericIntervalSearchForm.ru.resx">
+      <DependentUpon>NumericIntervalSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\PersonListNewSearchForm.ru.resx">
+      <DependentUpon>PersonListNewSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\LinkedDokumentSearchForm.ru.resx">
+      <DependentUpon>LinkedDokumentSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TemplateListSearchForm.ru.resx">
+      <DependentUpon>TemplateListSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextSearchForm.ru.resx">
+      <DependentUpon>TextSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\Text0SearchForm.ru.resx">
+      <DependentUpon>Text0SearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextListSearchForm.ru.resx">
+      <DependentUpon>TextListSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TwoEmployeesListsSearchForm.ru.resx">
+      <DependentUpon>TwoEmployeesListsSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TypesListSearchForm.ru.resx">
+      <DependentUpon>TypesListSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\КодДокументаSearchForm.ru.resx">
+      <DependentUpon>КодДокументаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ЛицаSearchForm.ru.resx">
+      <DependentUpon>ЛицаSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\НомерSearchForm.ru.resx">
+      <DependentUpon>НомерSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипДокументаSearchForm.ru.resx">
+      <DependentUpon>ТипДокументаSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипПечатнойФормыSearchForm.ru.resx">
+      <DependentUpon>ТипПечатнойФормыSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипыФиноперацийSearchForm.ru.resx">
+      <DependentUpon>ТипыФиноперацийSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ХранилищеSearchForm.ru.resx">
+      <DependentUpon>ХранилищеSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SearchOptionsDialog.ru.resx">
+      <DependentUpon>SearchOptionsDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SaveAsDialog.ru.resx">
+      <DependentUpon>SaveAsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectArchiveDialog.ru.resx">
+      <DependentUpon>SelectArchiveDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocDialog.ru.resx">
+      <DependentUpon>SelectDocDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocUniversalDialog.en.resx">
+      <DependentUpon>SelectDocUniversalDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocUniversalDialog.et.resx">
+      <DependentUpon>SelectDocUniversalDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocUniversalDialog.resx">
+      <DependentUpon>SelectDocUniversalDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocUniversalDialog.ru.resx">
+      <DependentUpon>SelectDocUniversalDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectEmployeeDialog.ru.resx">
+      <DependentUpon>SelectEmployeeDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectImageDialog.en.resx">
+      <DependentUpon>SelectImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectImageDialog.et.resx">
+      <DependentUpon>SelectImageDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectImageDialog.resx">
+      <DependentUpon>SelectImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\DocUserListDialog.et.resx">
+      <DependentUpon>DocUserListDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LinkTypeDialog.et.resx">
+      <DependentUpon>LinkTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListEditDialog.et.resx">
+      <DependentUpon>MailingListEditDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListManageDialog.et.resx">
+      <DependentUpon>MailingListManageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListShareDialog.et.resx">
+      <DependentUpon>MailingListShareDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\NumberConfirmDialog.en.resx">
+      <DependentUpon>NumberConfirmDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\NumberConfirmDialog.et.resx">
+      <DependentUpon>NumberConfirmDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\NumberConfirmDialog.resx">
+      <DependentUpon>NumberConfirmDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PersonContactDialog.et.resx">
+      <DependentUpon>PersonContactDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\DocPrintDialog.et.resx">
+      <DependentUpon>DocPrintDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\PrintEFormSelectDialog.et.resx">
+      <DependentUpon>PrintEFormSelectDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SavePartDialog.et.resx">
+      <DependentUpon>SavePartDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\EnterQueryNameDialog.et.resx">
+      <DependentUpon>EnterQueryNameDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterStringDialog.en.resx">
+      <DependentUpon>EnterStringDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterStringDialog.et.resx">
+      <DependentUpon>EnterStringDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\Base.et.resx">
+      <DependentUpon>Base.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\SimpleText.et.resx">
+      <DependentUpon>SimpleText.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesDocImageDialog.et.resx">
+      <DependentUpon>PropertiesDocImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\AreasListSearchForm.et.resx">
+      <DependentUpon>AreasListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BaseSearchForm.et.resx">
+      <DependentUpon>BaseSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BusinessProjectListSearchForm.et.resx">
+      <DependentUpon>BusinessProjectListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\DateIntervalSearchForm.et.resx">
+      <DependentUpon>DateIntervalSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\NumericIntervalSearchForm.et.resx">
+      <DependentUpon>NumericIntervalSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\PersonListNewSearchForm.et.resx">
+      <DependentUpon>PersonListNewSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\LinkedDokumentSearchForm.et.resx">
+      <DependentUpon>LinkedDokumentSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TemplateListSearchForm.et.resx">
+      <DependentUpon>TemplateListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextSearchForm.et.resx">
+      <DependentUpon>TextSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\Text0SearchForm.et.resx">
+      <DependentUpon>Text0SearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextListSearchForm.et.resx">
+      <DependentUpon>TextListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TwoEmployeesListsSearchForm.et.resx">
+      <DependentUpon>TwoEmployeesListsSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TypesListSearchForm.et.resx">
+      <DependentUpon>TypesListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\КодДокументаSearchForm.et.resx">
+      <DependentUpon>КодДокументаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ЛицаSearchForm.et.resx">
+      <DependentUpon>ЛицаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\НомерSearchForm.et.resx">
+      <DependentUpon>НомерSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипДокументаSearchForm.et.resx">
+      <DependentUpon>ТипДокументаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипыФиноперацийSearchForm.et.resx">
+      <DependentUpon>ТипыФиноперацийSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ХранилищеSearchForm.et.resx">
+      <DependentUpon>ХранилищеSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SearchOptionsDialog.et.resx">
+      <DependentUpon>SearchOptionsDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SaveAsDialog.et.resx">
+      <DependentUpon>SaveAsDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectArchiveDialog.et.resx">
+      <DependentUpon>SelectArchiveDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocDialog.et.resx">
+      <DependentUpon>SelectDocDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectEmployeeDialog.et.resx">
+      <DependentUpon>SelectEmployeeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectImageDialog.ru.resx">
+      <DependentUpon>SelectImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPersonDialog.et.resx">
+      <DependentUpon>SelectPersonDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPersonDialog.ru.resx">
+      <DependentUpon>SelectPersonDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPrintingFormDialog.et.resx">
+      <DependentUpon>SelectPrintingFormDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPrintingFormDialog.ru.resx">
+      <DependentUpon>SelectPrintingFormDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectSenderDialog.et.resx">
+      <DependentUpon>SelectSenderDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectSenderDialog.ru.resx">
+      <DependentUpon>SelectSenderDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectServerDialog.et.resx">
+      <DependentUpon>SelectServerDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectServerDialog.ru.resx">
+      <DependentUpon>SelectServerDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectSignEmployeeDialog.resx">
+      <DependentUpon>SelectSignEmployeeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\DocUserListDialog.en.resx">
+      <DependentUpon>DocUserListDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\DocUserListDialog.resx">
+      <DependentUpon>DocUserListDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\EmpContacts.resx">
+      <DependentUpon>EmpContacts.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LinkTypeDialog.en.resx">
+      <DependentUpon>LinkTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\LinkTypeDialog.resx">
+      <DependentUpon>LinkTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListEditDialog.en.resx">
+      <DependentUpon>MailingListEditDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListEditDialog.resx">
+      <DependentUpon>MailingListEditDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListManageDialog.en.resx">
+      <DependentUpon>MailingListManageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListManageDialog.resx">
+      <DependentUpon>MailingListManageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListShareDialog.en.resx">
+      <DependentUpon>MailingListShareDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\MailingListShareDialog.resx">
+      <DependentUpon>MailingListShareDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PersonContactDialog.en.resx">
+      <DependentUpon>PersonContactDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PersonContactDialog.resx">
+      <DependentUpon>PersonContactDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\DocPrintDialog.en.resx">
+      <DependentUpon>DocPrintDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\DocPrintDialog.resx">
+      <DependentUpon>DocPrintDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\PrintEFormSelectDialog.en.resx">
+      <DependentUpon>PrintEFormSelectDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\PrintDialogs\PrintEFormSelectDialog.resx">
+      <DependentUpon>PrintEFormSelectDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SavePartDialog.en.resx">
+      <DependentUpon>SavePartDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendMessageDialog.en.resx">
+      <DependentUpon>SendMessageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\SendMessageDialog.resx">
+      <DependentUpon>SendMessageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\EnterQueryNameDialog.en.resx">
+      <DependentUpon>EnterQueryNameDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\EnterQueryNameDialog.resx">
+      <DependentUpon>EnterQueryNameDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterStringDialog.resx">
+      <DependentUpon>EnterStringDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\Base.en.resx">
+      <DependentUpon>Base.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\Base.resx">
+      <DependentUpon>Base.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\SimpleText.en.resx">
+      <DependentUpon>SimpleText.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OptionsDialogs\SimpleText.resx">
+      <DependentUpon>SimpleText.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesDocImageDialog.en.resx">
+      <DependentUpon>PropertiesDocImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDialogs\PropertiesDocImageDialog.resx">
+      <DependentUpon>PropertiesDocImageDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\AreasListSearchForm.en.resx">
+      <DependentUpon>AreasListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\AreasListSearchForm.resx">
+      <DependentUpon>AreasListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BaseSearchForm.en.resx">
+      <DependentUpon>BaseSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BaseSearchForm.resx">
+      <DependentUpon>BaseSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BusinessProjectListSearchForm.en.resx">
+      <DependentUpon>BusinessProjectListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\BusinessProjectListSearchForm.resx">
+      <DependentUpon>BusinessProjectListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\DateIntervalSearchForm.en.resx">
+      <DependentUpon>DateIntervalSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\DateIntervalSearchForm.resx">
+      <DependentUpon>DateIntervalSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\NumericIntervalSearchForm.en.resx">
+      <DependentUpon>NumericIntervalSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\NumericIntervalSearchForm.resx">
+      <DependentUpon>NumericIntervalSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\DefaultSearchForm.resx">
+      <DependentUpon>DefaultSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\EmployeeSearchForm.resx">
+      <DependentUpon>EmployeeSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\EmployeeListSearchForm.resx">
+      <DependentUpon>EmployeeListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\PersonListSearchForm.resx">
+      <DependentUpon>PersonListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\PersonListNewSearchForm.en.resx">
+      <DependentUpon>PersonListNewSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\PersonListNewSearchForm.resx">
+      <DependentUpon>PersonListNewSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\LinkedDokumentSearchForm.en.resx">
+      <DependentUpon>LinkedDokumentSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\LinkedDokumentSearchForm.resx">
+      <DependentUpon>LinkedDokumentSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TemplateListSearchForm.en.resx">
+      <DependentUpon>TemplateListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TemplateListSearchForm.resx">
+      <DependentUpon>TemplateListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextSearchForm.en.resx">
+      <DependentUpon>TextSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextSearchForm.resx">
+      <DependentUpon>TextSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\Text0SearchForm.en.resx">
+      <DependentUpon>Text0SearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\Text0SearchForm.resx">
+      <DependentUpon>Text0SearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextListSearchForm.en.resx">
+      <DependentUpon>TextListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TextListSearchForm.resx">
+      <DependentUpon>TextListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TwoEmployeesListsSearchForm.en.resx">
+      <DependentUpon>TwoEmployeesListsSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TwoEmployeesListsSearchForm.resx">
+      <DependentUpon>TwoEmployeesListsSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TypesListSearchForm.en.resx">
+      <DependentUpon>TypesListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\TypesListSearchForm.resx">
+      <DependentUpon>TypesListSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\БухгалтерииSearchForm.resx">
+      <DependentUpon>БухгалтерииSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\КодДокументаSearchForm.en.resx">
+      <DependentUpon>КодДокументаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\КодДокументаSearchForm.resx">
+      <DependentUpon>КодДокументаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ЛицаSearchForm.en.resx">
+      <DependentUpon>ЛицаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ЛицаSearchForm.resx">
+      <DependentUpon>ЛицаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\НомерSearchForm.en.resx">
+      <DependentUpon>НомерSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\НомерSearchForm.resx">
+      <DependentUpon>НомерSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипДокументаSearchForm.en.resx">
+      <DependentUpon>ТипДокументаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипДокументаSearchForm.resx">
+      <DependentUpon>ТипДокументаSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипПечатнойФормыSearchForm.en.resx">
+      <DependentUpon>ТипПечатнойФормыSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипПечатнойФормыSearchForm.resx">
+      <DependentUpon>ТипПечатнойФормыSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипыФиноперацийSearchForm.en.resx">
+      <DependentUpon>ТипыФиноперацийSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ТипыФиноперацийSearchForm.resx">
+      <DependentUpon>ТипыФиноперацийSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ХранилищеSearchForm.en.resx">
+      <DependentUpon>ХранилищеSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\Dialogs\ХранилищеSearchForm.resx">
+      <DependentUpon>ХранилищеSearchForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SearchOptionsDialog.en.resx">
+      <DependentUpon>SearchOptionsDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SearchOptionsDialog.resx">
+      <DependentUpon>SearchOptionsDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SaveAsDialog.en.resx">
+      <DependentUpon>SaveAsDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Search\SaveAsDialog.resx">
+      <DependentUpon>SaveAsDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectArchiveDialog.en.resx">
+      <DependentUpon>SelectArchiveDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectArchiveDialog.resx">
+      <DependentUpon>SelectArchiveDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocDialog.en.resx">
+      <DependentUpon>SelectDocDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectDocDialog.resx">
+      <DependentUpon>SelectDocDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectEmployeeDialog.en.resx">
+      <DependentUpon>SelectEmployeeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectEmployeeDialog.resx">
+      <DependentUpon>SelectEmployeeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPersonDialog.en.resx">
+      <DependentUpon>SelectPersonDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPersonDialog.resx">
+      <DependentUpon>SelectPersonDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPrintingFormDialog.en.resx">
+      <DependentUpon>SelectPrintingFormDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectPrintingFormDialog.resx">
+      <DependentUpon>SelectPrintingFormDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectSenderDialog.en.resx">
+      <DependentUpon>SelectSenderDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectSenderDialog.resx">
+      <DependentUpon>SelectSenderDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectServerDialog.en.resx">
+      <DependentUpon>SelectServerDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectServerDialog.resx">
+      <DependentUpon>SelectServerDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectTypeDialog.en.resx">
+      <DependentUpon>SelectTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectTypeDialog.et.resx">
+      <DependentUpon>SelectTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectTypeDialog.resx">
+      <DependentUpon>SelectTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectTypeDialog.ru.resx">
+      <DependentUpon>SelectTypeDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectUsedPersonDialog.en.resx">
+      <DependentUpon>SelectUsedPersonDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectUsedPersonDialog.et.resx">
+      <DependentUpon>SelectUsedPersonDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectUsedPersonDialog.resx">
+      <DependentUpon>SelectUsedPersonDialog.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SelectUsedPersonDialog.ru.resx">
+      <DependentUpon>SelectUsedPersonDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SimilarDocsDescriptionDialog.en.resx">
+      <DependentUpon>SimilarDocsDescriptionDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SimilarDocsDescriptionDialog.et.resx">
+      <DependentUpon>SimilarDocsDescriptionDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SimilarDocsDescriptionDialog.resx">
+      <DependentUpon>SimilarDocsDescriptionDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Select\SimilarDocsDescriptionDialog.ru.resx">
+      <DependentUpon>SimilarDocsDescriptionDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StringResources.et.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>StringResources.et.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StringResources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>StringResources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Web References\EWSMail\UploadItemsResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="https://mail.kescom.com/ews/Services.wsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\EWSMail\</RelPath>
+      <UpdateFromURL>https://mail.kescom.com/ews/Services.wsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>
+      </CachedAppSettingsObjectName>
+      <CachedSettingsPropName>
+      </CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ДСП.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\margin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CloseThick.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\closethick.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Zoom.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Данный проект ссылается на пакеты NuGet, отсутствующие на этом компьютере. Используйте восстановление пакетов NuGet, чтобы скачать их.  Дополнительную информацию см. по адресу: http://go.microsoft.com/fwlink/?LinkID=322105. Отсутствует следующий файл: {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\PdfiumViewer.Native.x86.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86.v8-xfa.props'))" />
+    <Error Condition="!Exists('..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\PdfiumViewer.Native.x86_64.v8-xfa.2018.4.8.256\Build\PdfiumViewer.Native.x86_64.v8-xfa.props'))" />
+  </Target>
+</Project>
