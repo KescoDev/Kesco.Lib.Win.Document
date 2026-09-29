@@ -232,14 +232,10 @@
     <Reference Include="System.Xml">
       <Name>System.XML</Name>
     </Reference>
-    <COMReference Include="UDC">
-      <Guid>{729D6DDE-DEB2-4C4D-AD35-DE53F9D61884}</Guid>
-      <VersionMajor>6</VersionMajor>
-      <VersionMinor>1</VersionMinor>
-      <Lcid>0</Lcid>
-      <WrapperTool>tlbimp</WrapperTool>
-      <Isolated>False</Isolated>
-    </COMReference>
+    <Reference Include="Interop.UDC">
+      <HintPath>..\_Assemblies\Interop.UDC.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
     <ProjectReference Include="..\Kesco.Lib.Win.Error\Kesco.Lib.Win.Error.csproj">
       <Project>{A6E0282A-D134-40DD-8EFA-A3F6332B4EDD}</Project>
       <Name>Kesco.Lib.Win.Error</Name>
